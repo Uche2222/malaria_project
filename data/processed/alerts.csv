@@ -1,0 +1,53 @@
+country,year,deaths,threshold
+Benin,2005,13450.0,12692.5
+Cape Verde,2006,8.0,5.6
+Chad,2005,10421.6,10136.4
+Chad,2009,12711.25,12616.7
+Comoros,2005,92.0,89.0
+Comoros,2010,92.0,91.2
+Comoros,2012,125.0,103.3
+Comoros,2013,135.0,116.1
+Djibouti,2006,30.38,7.8
+Djibouti,2014,28.0,21.5
+Djibouti,2016,30.0,28.1
+Djibouti,2018,43.0,32.7
+Djibouti,2019,97.0,38.3
+Djibouti,2020,129.0,62.1
+Djibouti,2021,118.0,88.1
+Equatorial Guinea,2005,594.27,541.5
+Equatorial Guinea,2012,625.58,623.1
+Equatorial Guinea,2013,695.89,639.4
+Equatorial Guinea,2014,752.86,677.0
+Equatorial Guinea,2015,753.03,723.8
+Eritrea,2010,161.0,140.1
+Eritrea,2014,227.0,166.4
+Eritrea,2017,221.0,215.8
+Eritrea,2019,437.0,240.0
+Eritrea,2020,372.0,319.7
+Gambia,2008,523.61,504.4
+Gambia,2009,531.47,522.0
+Gambia,2010,578.21,535.5
+Gambia,2011,682.24,566.7
+Gambia,2012,711.35,638.4
+Gambia,2013,694.05,691.2
+Madagascar,2012,3941.0,3119.4
+Madagascar,2013,3701.0,3666.7
+Madagascar,2015,5800.0,3914.1
+Madagascar,2020,10266.0,5633.0
+Madagascar,2021,12602.0,7425.7
+Mali,2012,23448.6,23256.3
+Mauritania,2014,717.0,700.7
+Mauritania,2015,742.2,715.1
+Mauritania,2016,766.19,733.8
+Mauritania,2017,760.79,754.9
+Mauritania,2018,769.1,769.0
+Niger,2009,25832.24,24280.2
+Niger,2011,30456.0,27121.3
+Sierra Leone,2009,14576.0,14438.0
+Somalia,2005,3565.0,3500.6
+South Africa,2017,301.0,244.2
+Sudan,2018,5882.0,5474.0
+Sudan,2019,6673.0,5795.8
+Sudan,2020,7635.0,6260.6
+Sudan,2021,7784.0,6883.5
+Zimbabwe,2007,4230.84,2604.2
