@@ -1,0 +1,2803 @@
+country,model,error
+Angola,Baseline,6.720160481444333
+Angola,Baseline,12.701278070618818
+Angola,Baseline,16.03583582193208
+Angola,Holt,3.3788338756778113
+Angola,Holt,6.0543009813657305
+Angola,Holt,6.257306946260692
+Angola,Random Forest,4.525815049452511
+Angola,Random Forest,8.603187080585146
+Angola,Random Forest,10.218771652562229
+Benin,Baseline,10.450017787264319
+Benin,Baseline,10.616955170883267
+Benin,Baseline,6.0289314045730285
+Benin,Holt,0.40910678512470783
+Benin,Holt,11.060807331900463
+Benin,Holt,28.156788847015886
+Benin,Random Forest,7.1357598092083485
+Benin,Random Forest,6.113785177227862
+Benin,Random Forest,0.35405462599238025
+Botswana,Baseline,66.66666666666666
+Botswana,Baseline,70.58823529411765
+Botswana,Baseline,44.44444444444444
+Botswana,Holt,12.500071181273675
+Botswana,Holt,93.6851352789533
+Botswana,Holt,100.0
+Botswana,Random Forest,129.8330606908885
+Botswana,Random Forest,63.586244661838045
+Botswana,Random Forest,40.78215915347523
+Burkina Faso,Baseline,18.36869661063654
+Burkina Faso,Baseline,25.353099101202286
+Burkina Faso,Baseline,29.354372440375816
+Burkina Faso,Holt,3.626343697744684
+Burkina Faso,Holt,5.871366168701485
+Burkina Faso,Holt,18.977353786114197
+Burkina Faso,Random Forest,10.387567408220308
+Burkina Faso,Random Forest,11.467231216101883
+Burkina Faso,Random Forest,11.920401337809428
+Burundi,Baseline,5.917978889081156
+Burundi,Baseline,8.01894772458129
+Burundi,Baseline,15.285135556248052
+Burundi,Holt,2.6648209298290295
+Burundi,Holt,1.6579259396849744
+Burundi,Holt,6.497351247347118
+Burundi,Random Forest,2.8176932516849345
+Burundi,Random Forest,2.0810169406549077
+Burundi,Random Forest,6.701711911228654
+Cameroon,Baseline,0.7755775577557755
+Cameroon,Baseline,2.4492534809595705
+Cameroon,Baseline,3.6930129892181003
+Cameroon,Holt,2.377250398585722
+Cameroon,Holt,3.961126414583316
+Cameroon,Holt,6.039292248787302
+Cameroon,Random Forest,0.8201877747233114
+Cameroon,Random Forest,2.2216691902060157
+Cameroon,Random Forest,3.0597643065844236
+Cape Verde,Baseline,100.0
+Cape Verde,Baseline,100.0
+Cape Verde,Holt,71.51060427083615
+Cape Verde,Holt,87.7692655528605
+Cape Verde,Random Forest,111.94654598941074
+Cape Verde,Random Forest,105.51127477466639
+Central African Republic,Baseline,10.415375077495352
+Central African Republic,Baseline,12.916834069907592
+Central African Republic,Baseline,7.434944237918216
+Central African Republic,Holt,11.760892476927834
+Central African Republic,Holt,20.898249892697866
+Central African Republic,Holt,10.644861768487273
+Central African Republic,Random Forest,13.745636417259474
+Central African Republic,Random Forest,21.05430798263609
+Central African Republic,Random Forest,9.01627426981979
+Chad,Baseline,1.662092101250381
+Chad,Baseline,3.349569127013863
+Chad,Baseline,5.238410109470281
+Chad,Holt,0.5693741703339826
+Chad,Holt,0.7179455753341504
+Chad,Holt,0.5873231788676642
+Chad,Random Forest,1.7394269762099284
+Chad,Random Forest,4.595637334516496
+Chad,Random Forest,8.539036526246695
+Comoros,Baseline,33.33333333333333
+Comoros,Baseline,55.55555555555556
+Comoros,Baseline,89.47368421052632
+Comoros,Holt,1922.5001171256295
+Comoros,Holt,545.9641124478705
+Comoros,Holt,46.311938754862695
+Comoros,Random Forest,55.98062572951431
+Comoros,Random Forest,42.589912788901515
+Comoros,Random Forest,83.34742507312144
+Congo,Baseline,2.559150169000483
+Congo,Baseline,4.224015187470337
+Congo,Baseline,9.628302731751008
+Congo,Holt,3.6811953077597153
+Congo,Holt,6.162360139254706
+Congo,Holt,12.245602393394082
+Congo,Random Forest,2.615219452809195
+Congo,Random Forest,2.548233148122837
+Congo,Random Forest,4.477715106883635
+Cote d'Ivoire,Baseline,1.0137210731107924
+Cote d'Ivoire,Baseline,6.1274033792969504
+Cote d'Ivoire,Baseline,12.32541266098313
+Cote d'Ivoire,Holt,0.0614376145505027
+Cote d'Ivoire,Holt,4.088172329429435
+Cote d'Ivoire,Holt,9.46852866321682
+Cote d'Ivoire,Random Forest,1.9285264653654928
+Cote d'Ivoire,Random Forest,0.23918181195237923
+Cote d'Ivoire,Random Forest,3.831549037134375
+Democratic Republic of Congo,Baseline,9.74750265040092
+Democratic Republic of Congo,Baseline,11.88681720774961
+Democratic Republic of Congo,Baseline,22.07941214387005
+Democratic Republic of Congo,Holt,13.008914166287397
+Democratic Republic of Congo,Holt,18.25502540312976
+Democratic Republic of Congo,Holt,30.526749574920082
+Democratic Republic of Congo,Random Forest,12.416166832271214
+Democratic Republic of Congo,Random Forest,19.855518226746632
+Democratic Republic of Congo,Random Forest,34.82941169928696
+Djibouti,Baseline,20.0
+Djibouti,Baseline,7.6923076923076925
+Djibouti,Baseline,44.18604651162791
+Djibouti,Holt,39.916665021929084
+Djibouti,Holt,26.759047956449226
+Djibouti,Holt,53.34815216459272
+Djibouti,Random Forest,39.73385849942011
+Djibouti,Random Forest,39.83736787071456
+Djibouti,Random Forest,71.6915052314031
+Equatorial Guinea,Baseline,0.5095541401273885
+Equatorial Guinea,Baseline,0.3856041131105398
+Equatorial Guinea,Baseline,3.856382978723404
+Equatorial Guinea,Holt,2.0042457459462377
+Equatorial Guinea,Holt,5.458439326736475
+Equatorial Guinea,Holt,11.728721651375226
+Equatorial Guinea,Random Forest,0.2520575715887355
+Equatorial Guinea,Random Forest,1.168888772724308
+Equatorial Guinea,Random Forest,7.746767682602693
+Eritrea,Baseline,35.35353535353536
+Eritrea,Baseline,42.081447963800905
+Eritrea,Baseline,34.69387755102041
+Eritrea,Holt,11.367158416318201
+Eritrea,Holt,13.357291625240721
+Eritrea,Holt,5.850890143237767
+Eritrea,Random Forest,60.07779511059449
+Eritrea,Random Forest,62.48347972202198
+Eritrea,Random Forest,44.513951567465085
+Eswatini,Baseline,66.66666666666666
+Eswatini,Baseline,75.0
+Eswatini,Baseline,150.0
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Random Forest,75.6158935656997
+Eswatini,Random Forest,67.35575274092908
+Eswatini,Random Forest,225.74458963110945
+Ethiopia,Baseline,36.04989336263168
+Ethiopia,Baseline,74.7551054291881
+Ethiopia,Baseline,223.86153846153846
+Ethiopia,Holt,34.90010091325863
+Ethiopia,Holt,71.8013051059175
+Ethiopia,Holt,215.65042787398673
+Ethiopia,Random Forest,29.197660224846782
+Ethiopia,Random Forest,61.52591120029914
+Ethiopia,Random Forest,197.603635393139
+Gabon,Baseline,1.2594458438287155
+Gabon,Baseline,3.4482758620689653
+Gabon,Baseline,5.995203836930456
+Gabon,Holt,1.2594459264044198
+Gabon,Holt,3.448276001537962
+Gabon,Holt,5.995204029895133
+Gabon,Random Forest,0.01600938525039124
+Gabon,Random Forest,1.0081106139979967
+Gabon,Random Forest,0.822236483775601
+Gambia,Baseline,7.967479674796748
+Gambia,Baseline,11.784511784511785
+Gambia,Baseline,10.666666666666668
+Gambia,Holt,10.222224550327148
+Gambia,Holt,16.45342801901456
+Gambia,Holt,17.600007313563502
+Gambia,Random Forest,13.668521853826443
+Gambia,Random Forest,22.250515662368617
+Gambia,Random Forest,23.348864987249137
+Ghana,Baseline,7.866265354266656
+Ghana,Baseline,15.084186773129666
+Ghana,Baseline,19.427181842745203
+Ghana,Holt,1.2771496711527468
+Ghana,Holt,4.426315019184921
+Ghana,Holt,10.942988597191444
+Ghana,Random Forest,0.863467761823535
+Ghana,Random Forest,2.7964544948020267
+Ghana,Random Forest,4.898706045139263
+Guinea,Baseline,5.91223613909083
+Guinea,Baseline,5.514834205933682
+Guinea,Baseline,4.313319530710835
+Guinea,Holt,4.4459859788314136
+Guinea,Holt,2.5933371011887925
+Guinea,Holt,0.019024806855686634
+Guinea,Random Forest,3.476116459905977
+Guinea,Random Forest,2.6241646371844873
+Guinea,Random Forest,2.94993150970216
+Guinea-Bissau,Baseline,1.9883040935672516
+Guinea-Bissau,Baseline,1.9883040935672516
+Guinea-Bissau,Baseline,0.4750593824228029
+Guinea-Bissau,Holt,11.399543176183332
+Guinea-Bissau,Holt,20.810782141217757
+Guinea-Bissau,Holt,29.144688890552988
+Guinea-Bissau,Random Forest,3.2615683395210135
+Guinea-Bissau,Random Forest,4.2288796839238385
+Guinea-Bissau,Random Forest,2.9504398861500287
+Kenya,Baseline,0.5723552418200897
+Kenya,Baseline,2.259939984996249
+Kenya,Baseline,3.392344054129206
+Kenya,Holt,1.4264334412398152
+Kenya,Holt,3.939103840108417
+Kenya,Holt,5.8819079560028875
+Kenya,Random Forest,0.1326112140145989
+Kenya,Random Forest,1.321589284309486
+Kenya,Random Forest,1.9717436581129004
+Liberia,Baseline,14.081325301204819
+Liberia,Baseline,21.90280629705681
+Liberia,Baseline,23.62784471218206
+Liberia,Holt,12.165361063984337
+Liberia,Holt,16.358425513299775
+Liberia,Holt,14.48709495106476
+Liberia,Random Forest,14.578065611729835
+Liberia,Random Forest,24.5911012628271
+Liberia,Random Forest,28.327859049906444
+Madagascar,Baseline,64.48140900195695
+Madagascar,Baseline,31.482205709816192
+Madagascar,Baseline,37.67403767403768
+Madagascar,Holt,47.631095558768145
+Madagascar,Holt,34.26483159343151
+Madagascar,Holt,57.60540108381929
+Madagascar,Random Forest,31.193412820640987
+Madagascar,Random Forest,24.855358810242645
+Madagascar,Random Forest,23.59375756660954
+Malawi,Baseline,3.5109983079526224
+Malawi,Baseline,4.513097949886104
+Malawi,Baseline,6.068487212830516
+Malawi,Holt,2.0727581168575875
+Malawi,Holt,6.762528583908067
+Malawi,Holt,11.096662473918006
+Malawi,Random Forest,0.9503473558196559
+Malawi,Random Forest,1.7652708420796093
+Malawi,Random Forest,4.664350719496572
+Mali,Baseline,9.539511743607545
+Mali,Baseline,12.021534638821512
+Mali,Baseline,16.258365567630626
+Mali,Holt,7.53210676034664
+Mali,Holt,22.895343828972138
+Mali,Holt,38.09786922225578
+Mali,Random Forest,0.21788924459235345
+Mali,Random Forest,7.036919507327631
+Mali,Random Forest,12.607717691936712
+Mauritania,Baseline,23.987854251012145
+Mauritania,Baseline,4.209183673469387
+Mauritania,Baseline,15.04524886877828
+Mauritania,Holt,20.88336698926826
+Mauritania,Holt,3.784932878383703
+Mauritania,Holt,4.335360476580682
+Mauritania,Random Forest,22.98207494933943
+Mauritania,Random Forest,0.3397377996710516
+Mauritania,Random Forest,9.506581315151328
+Mozambique,Baseline,4.30758956256261
+Mozambique,Baseline,10.339607407781198
+Mozambique,Baseline,15.205479452054796
+Mozambique,Holt,2.041692416065608
+Mozambique,Holt,3.0933035966299336
+Mozambique,Holt,5.832455038506188
+Mozambique,Random Forest,2.935802998348157
+Mozambique,Random Forest,3.0489995371952343
+Mozambique,Random Forest,4.450473236973687
+Namibia,Baseline,50.76923076923077
+Namibia,Baseline,43.859649122807014
+Namibia,Baseline,44.827586206896555
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,68.66791637273599
+Namibia,Random Forest,63.77158263908098
+Namibia,Random Forest,65.88141777999454
+Niger,Baseline,6.210631323927605
+Niger,Baseline,2.9019951216461317
+Niger,Baseline,0.08501852189226938
+Niger,Holt,4.983379149699953
+Niger,Holt,6.296306296183231
+Niger,Holt,5.1991383660022334
+Niger,Random Forest,5.353663781394063
+Niger,Random Forest,0.011494925255213033
+Niger,Random Forest,11.506718428116455
+Nigeria,Baseline,1.6149964790166855
+Nigeria,Baseline,4.58527114281844
+Nigeria,Baseline,6.650100775835888
+Nigeria,Holt,4.936335052111134
+Nigeria,Holt,9.903325659005064
+Nigeria,Holt,13.904677715677739
+Nigeria,Random Forest,3.0108640010455288
+Nigeria,Random Forest,13.871448637349843
+Nigeria,Random Forest,22.02401354733261
+Rwanda,Baseline,1.8670160497870947
+Rwanda,Baseline,3.5725780495654975
+Rwanda,Baseline,4.67706013363029
+Rwanda,Holt,1.333659414993672
+Rwanda,Holt,2.406004594573925
+Rwanda,Holt,2.8887210807211865
+Rwanda,Random Forest,1.8498170935739684
+Rwanda,Random Forest,3.13469590354667
+Rwanda,Random Forest,5.409847083658053
+Sao Tome and Principe,Baseline,100.0
+Sao Tome and Principe,Baseline,100.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Random Forest,78.15290196355787
+Sao Tome and Principe,Random Forest,88.51887347035111
+Senegal,Baseline,47.74414620217019
+Senegal,Baseline,25.460717749757517
+Senegal,Baseline,3.542132736763609
+Senegal,Holt,12.83516773394714
+Senegal,Holt,10.66762316493572
+Senegal,Holt,36.3041225333096
+Senegal,Random Forest,14.431314438772318
+Senegal,Random Forest,13.894981812519427
+Senegal,Random Forest,38.37684584662502
+Sierra Leone,Baseline,11.318565400843882
+Sierra Leone,Baseline,17.765874344381206
+Sierra Leone,Baseline,22.4245939675174
+Sierra Leone,Holt,10.453586223916414
+Sierra Leone,Holt,15.935721003361387
+Sierra Leone,Holt,19.570765013864865
+Sierra Leone,Random Forest,13.354944613556174
+Sierra Leone,Random Forest,22.593001484960638
+Sierra Leone,Random Forest,31.148061680949723
+Somalia,Baseline,3.8442582552981768
+Somalia,Baseline,6.9179389312977095
+Somalia,Baseline,12.15668617739757
+Somalia,Holt,7.330382708192623
+Somalia,Holt,13.66731507061203
+Somalia,Holt,21.710958244521734
+Somalia,Random Forest,1.676701019909619
+Somalia,Random Forest,5.268890852103891
+Somalia,Random Forest,5.771577225543078
+South Africa,Baseline,223.52941176470588
+South Africa,Baseline,63.45514950166113
+South Africa,Baseline,59.42028985507246
+South Africa,Holt,358.17981384125835
+South Africa,Holt,42.006451272177294
+South Africa,Holt,180.2029371528476
+South Africa,Random Forest,161.65715772527182
+South Africa,Random Forest,70.84631169178755
+South Africa,Random Forest,19.728480085751617
+South Sudan,Baseline,0.04058990664321472
+South Sudan,Baseline,5.560526652179471
+South Sudan,Baseline,3.323737241559801
+South Sudan,Holt,4.044982391848749
+South Sudan,Holt,2.712296207301568
+South Sudan,Holt,9.662407956200763
+South Sudan,Random Forest,7.501307877291062
+South Sudan,Random Forest,7.058636661842908
+South Sudan,Random Forest,13.61575276654588
+Sudan,Baseline,16.819973718791065
+Sudan,Baseline,28.126520681265205
+Sudan,Baseline,34.0625
+Sudan,Holt,6.805621375577145
+Sudan,Holt,10.533352618659892
+Sudan,Holt,9.720638797675164
+Sudan,Random Forest,13.1762418784064
+Sudan,Random Forest,21.682998244266845
+Sudan,Random Forest,25.923320371482628
+Tanzania,Baseline,0.4710113899117924
+Tanzania,Baseline,0.3756963337219847
+Tanzania,Baseline,0.15463917525773196
+Tanzania,Holt,2.931835897999854
+Tanzania,Holt,6.607852584028945
+Tanzania,Holt,8.83015416730362
+Tanzania,Random Forest,2.5720955367636194
+Tanzania,Random Forest,6.783533884573859
+Tanzania,Random Forest,12.172178078706994
+Togo,Baseline,10.96510124946144
+Togo,Baseline,33.51477449455677
+Togo,Baseline,44.772344013490724
+Togo,Holt,11.568289581736014
+Togo,Holt,34.96630384421151
+Togo,Holt,47.133220973445056
+Togo,Random Forest,11.962468996652436
+Togo,Random Forest,38.71148274009704
+Togo,Random Forest,57.737318956654526
+Uganda,Baseline,0.7993860714970902
+Uganda,Baseline,0.25313251487153526
+Uganda,Baseline,3.3302740264848563
+Uganda,Holt,10.41062909402318
+Uganda,Holt,22.439059273118104
+Uganda,Holt,31.144160359537427
+Uganda,Random Forest,9.76200438433638
+Uganda,Random Forest,16.36337174838595
+Uganda,Random Forest,17.618604101775613
+Zambia,Baseline,1.0718789407313998
+Zambia,Baseline,1.5585402939685757
+Zambia,Baseline,0.38528461347253296
+Zambia,Holt,0.9688395100086188
+Zambia,Holt,1.3514690494398631
+Zambia,Holt,0.689946537162509
+Zambia,Random Forest,1.5521904732862017
+Zambia,Random Forest,3.5770900319118457
+Zambia,Random Forest,6.779177896976169
+Zimbabwe,Baseline,40.26707755521315
+Zimbabwe,Baseline,20.239485981308412
+Zimbabwe,Baseline,68.16502463054186
+Zimbabwe,Holt,19.410682334444886
+Zimbabwe,Holt,32.630013138683
+Zimbabwe,Holt,40.92184206966419
+Zimbabwe,Random Forest,33.79314877136547
+Zimbabwe,Random Forest,25.161674709549064
+Zimbabwe,Random Forest,57.24874079331202
+Angola,Baseline,6.412015307964474
+Angola,Baseline,9.986804639211057
+Angola,Baseline,15.026552153674688
+Angola,Holt,1.4868240852996484
+Angola,Holt,0.0809769806121725
+Angola,Holt,0.49019852848723705
+Angola,Random Forest,0.8545011294071869
+Angola,Random Forest,3.769116290066056
+Angola,Random Forest,10.394645076881316
+Benin,Baseline,0.18641810918774968
+Benin,Baseline,4.937004199720018
+Benin,Baseline,4.770778978755125
+Benin,Holt,10.244119078172243
+Benin,Holt,26.86887566613862
+Benin,Holt,37.61647447910362
+Benin,Random Forest,2.2805742372429307
+Benin,Random Forest,9.539923536943178
+Benin,Random Forest,10.945758621526597
+Botswana,Baseline,82.35294117647058
+Botswana,Baseline,66.66666666666666
+Botswana,Baseline,57.14285714285714
+Botswana,Holt,93.16610233957645
+Botswana,Holt,100.0
+Botswana,Holt,100.0
+Botswana,Random Forest,75.39580636930886
+Botswana,Random Forest,64.88571804038826
+Botswana,Random Forest,48.128492424848204
+Burkina Faso,Baseline,5.90054861678534
+Burkina Faso,Baseline,9.280896169597687
+Burkina Faso,Baseline,11.435239206534423
+Burkina Faso,Holt,13.552001738309617
+Burkina Faso,Holt,30.866056164110468
+Burkina Faso,Holt,49.97236352721141
+Burkina Faso,Random Forest,2.8871540838984315
+Burkina Faso,Random Forest,8.464109294033086
+Burkina Faso,Random Forest,14.128436088481907
+Burundi,Baseline,2.2331246827947893
+Burundi,Baseline,9.956372701776255
+Burundi,Baseline,10.776594102207811
+Burundi,Holt,3.552698255633969
+Burundi,Holt,0.701152852537031
+Burundi,Holt,5.064072661125975
+Burundi,Random Forest,5.3517217803204264
+Burundi,Random Forest,2.5047158749110685
+Burundi,Random Forest,4.724042775537465
+Cameroon,Baseline,1.660795168595873
+Cameroon,Baseline,2.8949825961456828
+Cameroon,Baseline,5.777622621748996
+Cameroon,Holt,1.3935225455481226
+Cameroon,Holt,3.2878131567633915
+Cameroon,Holt,3.7563908674294892
+Cameroon,Random Forest,0.4788639852465878
+Cameroon,Random Forest,0.631562334142778
+Cameroon,Random Forest,3.165797038711434
+Cape Verde,Baseline,50.0
+Cape Verde,Holt,68.92804349502457
+Cape Verde,Random Forest,59.26630569137927
+Central African Republic,Baseline,2.7922860586580955
+Central African Republic,Baseline,19.925650557620816
+Central African Republic,Baseline,20.944763809047735
+Central African Republic,Holt,13.221369808716924
+Central African Republic,Holt,1.808693420461131
+Central African Republic,Holt,2.6213109695290853
+Central African Republic,Random Forest,6.177057481799757
+Central African Republic,Random Forest,9.313515673817399
+Central African Republic,Random Forest,2.1798541757777405
+Chad,Baseline,1.7159985013113528
+Chad,Baseline,3.636764381750055
+Chad,Baseline,1.3389499022115239
+Chad,Holt,0.31866688441299235
+Chad,Holt,0.1690717659039271
+Chad,Holt,4.411754328189071
+Chad,Random Forest,0.9538748453369683
+Chad,Random Forest,3.152805150688207
+Chad,Random Forest,1.5266690528785984
+Comoros,Baseline,66.66666666666666
+Comoros,Baseline,92.10526315789474
+Comoros,Baseline,93.33333333333333
+Comoros,Holt,35.96336153313586
+Comoros,Holt,98.43034945464414
+Comoros,Holt,100.0
+Comoros,Random Forest,61.10915733262723
+Comoros,Random Forest,90.46187089646149
+Comoros,Random Forest,89.77406367983554
+Congo,Baseline,1.7085904129093499
+Congo,Baseline,7.254814151365875
+Congo,Baseline,7.130044843049327
+Congo,Holt,3.181157236600772
+Congo,Holt,9.248135311210524
+Congo,Holt,9.730705830649484
+Congo,Random Forest,2.0884383322284186
+Congo,Random Forest,3.466673638316965
+Congo,Random Forest,11.87262732139122
+Cote d'Ivoire,Baseline,5.166051660516605
+Cote d'Ivoire,Baseline,11.427534917467803
+Cote d'Ivoire,Baseline,13.79645158442934
+Cote d'Ivoire,Holt,4.204699758112494
+Cote d'Ivoire,Holt,9.631779088248289
+Cote d'Ivoire,Holt,11.174860477094958
+Cote d'Ivoire,Random Forest,3.7284407745135963
+Cote d'Ivoire,Random Forest,8.044185547124197
+Cote d'Ivoire,Random Forest,7.935953131199038
+Democratic Republic of Congo,Baseline,2.3703660509934834
+Democratic Republic of Congo,Baseline,13.663787546731983
+Democratic Republic of Congo,Baseline,11.006723895075345
+Democratic Republic of Congo,Holt,4.760649310302534
+Democratic Republic of Congo,Holt,17.891356314385458
+Democratic Republic of Congo,Holt,17.543237008995376
+Democratic Republic of Congo,Random Forest,2.3788101607321863
+Democratic Republic of Congo,Random Forest,15.497745589457473
+Democratic Republic of Congo,Random Forest,16.931581215458774
+Djibouti,Baseline,15.384615384615385
+Djibouti,Baseline,30.23255813953488
+Djibouti,Baseline,69.0721649484536
+Djibouti,Holt,8.129015550021116
+Djibouti,Holt,31.10228935502691
+Djibouti,Holt,67.89846689518416
+Djibouti,Random Forest,7.84095464620281
+Djibouti,Random Forest,43.70709765339289
+Djibouti,Random Forest,78.93429335284942
+Equatorial Guinea,Baseline,0.8997429305912596
+Equatorial Guinea,Baseline,4.388297872340425
+Equatorial Guinea,Baseline,6.2246278755074425
+Equatorial Guinea,Holt,3.3097689005632183
+Equatorial Guinea,Holt,9.375000515022828
+Equatorial Guinea,Holt,13.836265994527924
+Equatorial Guinea,Random Forest,4.36786780221972
+Equatorial Guinea,Random Forest,12.280734716575699
+Equatorial Guinea,Random Forest,22.17011584308163
+Eritrea,Baseline,10.407239819004525
+Eritrea,Baseline,1.0204081632653061
+Eritrea,Baseline,54.794520547945204
+Eritrea,Holt,8.30575566299574
+Eritrea,Holt,12.872769607213938
+Eritrea,Holt,45.24726555353899
+Eritrea,Random Forest,38.29911742233677
+Eritrea,Random Forest,41.29649384324888
+Eritrea,Random Forest,79.32350860505402
+Eswatini,Baseline,85.0
+Eswatini,Baseline,50.0
+Eswatini,Baseline,0.0
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Random Forest,78.53136703195446
+Eswatini,Random Forest,64.4467108729951
+Eswatini,Random Forest,26.11072214975394
+Ethiopia,Baseline,28.449277768553877
+Ethiopia,Baseline,138.04615384615383
+Ethiopia,Baseline,171.07568325157675
+Ethiopia,Holt,24.957996561055886
+Ethiopia,Holt,125.1058531482729
+Ethiopia,Holt,148.9719804402712
+Ethiopia,Random Forest,22.620102260370707
+Ethiopia,Random Forest,110.62006527620407
+Ethiopia,Random Forest,121.07597458454428
+Gabon,Baseline,2.2167487684729066
+Gabon,Baseline,4.796163069544365
+Gabon,Baseline,5.476190476190476
+Gabon,Holt,0.985221707908978
+Gabon,Holt,2.398081581226642
+Gabon,Holt,1.9047619650761287
+Gabon,Random Forest,0.07179182620612057
+Gabon,Random Forest,0.09598244188297474
+Gabon,Random Forest,1.3151614482111589
+Gambia,Baseline,3.535353535353535
+Gambia,Baseline,2.5
+Gambia,Baseline,2.842809364548495
+Gambia,Holt,5.208331472583865
+Gambia,Holt,5.812496169343243
+Gambia,Holt,7.828171418891413
+Gambia,Random Forest,4.442266768001929
+Gambia,Random Forest,7.1977504377099235
+Gambia,Random Forest,13.502384647394427
+Ghana,Baseline,6.6915466064919285
+Ghana,Baseline,10.717824011528416
+Ghana,Baseline,10.588341129902842
+Ghana,Holt,1.7010936068331817
+Ghana,Holt,6.70089172673292
+Ghana,Holt,15.509176065662045
+Ghana,Random Forest,0.04816569497042958
+Ghana,Random Forest,0.24464966465943863
+Ghana,Random Forest,1.6192321430385914
+Guinea,Baseline,0.37521815008726
+Guinea,Baseline,1.5096618357487923
+Guinea,Baseline,4.762341714075977
+Guinea,Holt,2.1128812116838267
+Guinea,Holt,4.94541391311989
+Guinea,Holt,0.7194767366374281
+Guinea,Random Forest,6.463317100171835
+Guinea,Random Forest,11.038933660568777
+Guinea,Random Forest,6.673231799827041
+Guinea-Bissau,Baseline,0.0
+Guinea-Bissau,Baseline,1.5439429928741093
+Guinea-Bissau,Baseline,1.0638297872340425
+Guinea-Bissau,Holt,8.698856071608743
+Guinea-Bissau,Holt,16.122379746189132
+Guinea-Bissau,Holt,25.310361171816826
+Guinea-Bissau,Random Forest,4.377424566396656
+Guinea-Bissau,Random Forest,11.92264885817449
+Guinea-Bissau,Random Forest,20.781710325016764
+Kenya,Baseline,1.6972993248312078
+Kenya,Baseline,2.8362220780424505
+Kenya,Baseline,3.675457134981163
+Kenya,Holt,2.4492537022820744
+Kenya,Holt,4.322706715485694
+Kenya,Holt,5.885925206800907
+Kenya,Random Forest,1.3978382346567126
+Kenya,Random Forest,3.42361540009447
+Kenya,Random Forest,5.977861343481653
+Liberia,Baseline,9.103353867214237
+Liberia,Baseline,11.11111111111111
+Liberia,Baseline,9.598366235534376
+Liberia,Holt,6.031778580293711
+Liberia,Holt,0.7925396082669423
+Liberia,Holt,8.33513965711878
+Liberia,Random Forest,9.359125936133696
+Liberia,Random Forest,9.238792426189173
+Liberia,Random Forest,6.022637996316555
+Madagascar,Baseline,20.06257332811889
+Madagascar,Baseline,16.298116298116298
+Madagascar,Baseline,18.305355715427655
+Madagascar,Holt,9.1638480913472
+Madagascar,Holt,24.433243596024706
+Madagascar,Holt,31.334932915031928
+Madagascar,Random Forest,35.33864099104021
+Madagascar,Random Forest,28.768330048537816
+Madagascar,Random Forest,31.491837995922268
+Malawi,Baseline,0.9681093394077449
+Malawi,Baseline,2.4707412223667102
+Malawi,Baseline,2.901915264074289
+Malawi,Holt,2.576879313924182
+Malawi,Holt,4.724750813893923
+Malawi,Holt,7.936738314700556
+Malawi,Random Forest,0.6885483627773108
+Malawi,Random Forest,3.457164431293997
+Malawi,Random Forest,6.594935223466162
+Mali,Baseline,2.2658699639117317
+Mali,Baseline,6.133726284766992
+Mali,Baseline,23.63038191961093
+Mali,Holt,7.657491978169528
+Mali,Holt,14.421417683181694
+Mali,Holt,12.260668910381991
+Mali,Random Forest,6.606947529289191
+Mali,Random Forest,10.58572852203741
+Mali,Random Forest,3.1875466629563554
+Mauritania,Baseline,26.02040816326531
+Mauritania,Baseline,11.76470588235294
+Mauritania,Baseline,43.604651162790695
+Mauritania,Holt,44.290399074845645
+Mauritania,Holt,47.90071493331852
+Mauritania,Holt,115.64649873172695
+Mauritania,Random Forest,1.6727431263466843
+Mauritania,Random Forest,11.71712902083037
+Mauritania,Random Forest,12.057482306277743
+Mozambique,Baseline,5.782913659988898
+Mozambique,Baseline,10.447839831401476
+Mozambique,Baseline,15.843280282935455
+Mozambique,Holt,1.226219758199636
+Mozambique,Holt,0.9325603021208679
+Mozambique,Holt,0.8731206963011693
+Mozambique,Random Forest,2.57075781517319
+Mozambique,Random Forest,5.722246864404585
+Mozambique,Random Forest,10.205476389314336
+Namibia,Baseline,14.035087719298245
+Namibia,Baseline,12.068965517241379
+Namibia,Baseline,983.3333333333334
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,27.856983670354353
+Namibia,Random Forest,42.34736753291824
+Namibia,Random Forest,427.28082450539205
+Niger,Baseline,9.716054787666522
+Niger,Baseline,6.531244306795409
+Niger,Baseline,8.558433119836629
+Niger,Holt,11.460447966298462
+Niger,Holt,10.706680607619468
+Niger,Holt,15.342226962356126
+Niger,Random Forest,6.533405515196243
+Niger,Random Forest,3.3452230025209384
+Niger,Random Forest,8.646818611201535
+Nigeria,Baseline,3.019031923059557
+Nigeria,Baseline,5.1177558739887905
+Nigeria,Baseline,5.360762282441066
+Nigeria,Holt,5.89359608745492
+Nigeria,Holt,9.739363872951849
+Nigeria,Holt,11.775151028604965
+Nigeria,Random Forest,4.019305593418224
+Nigeria,Random Forest,10.679378124358214
+Nigeria,Random Forest,16.36910005159338
+Rwanda,Baseline,1.7380109430318635
+Rwanda,Baseline,2.8635062042634427
+Rwanda,Baseline,2.73972602739726
+Rwanda,Holt,0.5194480641507604
+Rwanda,Holt,0.3340914898051641
+Rwanda,Holt,1.1194093757251198
+Rwanda,Random Forest,2.600206590423968
+Rwanda,Random Forest,6.887214761370715
+Rwanda,Random Forest,16.189645748228962
+Sao Tome and Principe,Baseline,0.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Random Forest,37.86177204350734
+Senegal,Baseline,15.082444228903977
+Senegal,Baseline,34.71290082028337
+Senegal,Baseline,1.802325581395349
+Senegal,Holt,19.54964897009979
+Senegal,Holt,43.46218631904925
+Senegal,Holt,20.127785604089784
+Senegal,Random Forest,24.908578403414797
+Senegal,Random Forest,47.18794599831769
+Senegal,Random Forest,21.28613844970412
+Sierra Leone,Baseline,5.791764312018747
+Sierra Leone,Baseline,9.976798143851507
+Sierra Leone,Baseline,18.841669800676947
+Sierra Leone,Holt,6.182345102579915
+Sierra Leone,Holt,14.918792390387758
+Sierra Leone,Holt,21.511844847193956
+Sierra Leone,Random Forest,5.267681875189945
+Sierra Leone,Random Forest,8.598830370036554
+Sierra Leone,Random Forest,4.866477993863462
+Somalia,Baseline,3.196564885496183
+Somalia,Baseline,8.64475461503827
+Somalia,Baseline,12.693631669535286
+Somalia,Holt,6.127686402420861
+Somalia,Holt,14.177064921734345
+Somalia,Holt,20.624307953042088
+Somalia,Random Forest,1.4553966075180955
+Somalia,Random Forest,3.9133278061901775
+Somalia,Random Forest,6.392453549038549
+South Africa,Baseline,88.70431893687709
+South Africa,Baseline,50.72463768115942
+South Africa,Baseline,56.9620253164557
+South Africa,Holt,63.801452941057036
+South Africa,Holt,59.37294374510124
+South Africa,Holt,40.47726040610303
+South Africa,Random Forest,91.49994660215123
+South Africa,Random Forest,67.70036259289681
+South Africa,Random Forest,78.76880469045233
+South Sudan,Baseline,5.5221781925092674
+South Sudan,Baseline,3.2844805024862604
+South Sudan,Baseline,6.39564336372847
+South Sudan,Holt,2.851326435004889
+South Sudan,Holt,1.4680735380834418
+South Sudan,Holt,0.15754339629058742
+South Sudan,Random Forest,7.592108407083876
+South Sudan,Random Forest,7.277558325335108
+South Sudan,Random Forest,10.962022741818906
+Sudan,Baseline,13.592862935928629
+Sudan,Baseline,20.729166666666668
+Sudan,Baseline,27.671418873048204
+Sudan,Holt,0.48655469819151065
+Sudan,Holt,3.6576071955988705
+Sudan,Holt,5.859857491269437
+Sudan,Random Forest,7.933397576181439
+Sudan,Random Forest,10.090661051212066
+Sudan,Random Forest,13.113463770247332
+Tanzania,Baseline,0.8507146867038043
+Tanzania,Baseline,0.3178694158075601
+Tanzania,Baseline,0.8743633276740237
+Tanzania,Holt,1.7085466411650838
+Tanzania,Holt,1.722838404851736
+Tanzania,Holt,1.0590212886433352
+Tanzania,Random Forest,0.4025477438510368
+Tanzania,Random Forest,1.6071997543748229
+Tanzania,Random Forest,5.646884312902395
+Togo,Baseline,20.321410057024362
+Togo,Baseline,30.466554243957276
+Togo,Baseline,35.493286631640395
+Togo,Holt,7.12804617799583
+Togo,Holt,1.854975691181411
+Togo,Holt,9.077640144851426
+Togo,Random Forest,7.413760463444947
+Togo,Random Forest,7.924641858306656
+Togo,Random Forest,5.809417858612266
+Uganda,Baseline,1.0441716238450829
+Uganda,Baseline,2.5108168349285434
+Uganda,Baseline,1.943939298927698
+Uganda,Holt,11.493920380675242
+Uganda,Holt,19.13949504631845
+Uganda,Holt,33.008138522458985
+Uganda,Random Forest,0.3167327807427136
+Uganda,Random Forest,5.482453938334531
+Uganda,Random Forest,1.4705007504459524
+Zambia,Baseline,0.481500253421186
+Zambia,Baseline,1.4417101665423813
+Zambia,Baseline,1.9049975259772391
+Zambia,Holt,0.13486820458353369
+Zambia,Holt,2.6508525985808147
+Zambia,Holt,3.710185569741357
+Zambia,Random Forest,0.05405743302711147
+Zambia,Random Forest,1.323303807754384
+Zambia,Random Forest,0.3760154548930378
+Zimbabwe,Baseline,43.13668224299065
+Zimbabwe,Baseline,19.889162561576352
+Zimbabwe,Baseline,2.7958062905641534
+Zimbabwe,Holt,35.227174036349446
+Zimbabwe,Holt,34.989718849365254
+Zimbabwe,Holt,8.169970405990458
+Zimbabwe,Random Forest,41.56015270292257
+Zimbabwe,Random Forest,22.27736226063249
+Zimbabwe,Random Forest,2.664805615002854
+Angola,Baseline,3.819709702062643
+Angola,Baseline,9.204746607224807
+Angola,Baseline,19.473194557506687
+Angola,Holt,2.1574332303512493
+Angola,Holt,2.3417912924127213
+Angola,Holt,3.996173736334758
+Angola,Random Forest,3.2156573024789434
+Angola,Random Forest,10.055863624130323
+Angola,Random Forest,23.53443319076525
+Benin,Baseline,5.1329911339244045
+Benin,Baseline,4.966455460305628
+Benin,Baseline,9.156976744186046
+Benin,Holt,5.328978543185876
+Benin,Holt,5.357809211785252
+Benin,Holt,9.767443006930424
+Benin,Random Forest,4.562152502195979
+Benin,Random Forest,3.447477095923663
+Benin,Random Forest,6.7727054204052655
+Botswana,Baseline,88.88888888888889
+Botswana,Baseline,142.85714285714286
+Botswana,Baseline,54.54545454545454
+Botswana,Holt,65.14163253834082
+Botswana,Holt,73.27144375942203
+Botswana,Holt,94.5023199806219
+Botswana,Random Forest,14.73989994945083
+Botswana,Random Forest,34.28091485480067
+Botswana,Random Forest,16.67534671239658
+Burkina Faso,Baseline,3.192001927246447
+Burkina Faso,Baseline,5.226309648099245
+Burkina Faso,Baseline,9.521043459893331
+Burkina Faso,Holt,2.8968929993161465
+Burkina Faso,Holt,7.191550651676029
+Burkina Faso,Holt,25.5373093500468
+Burkina Faso,Random Forest,5.66794959000157
+Burkina Faso,Random Forest,10.727531422810765
+Burkina Faso,Random Forest,27.5429583351885
+Burundi,Baseline,7.8996572140853845
+Burundi,Baseline,8.738613555658484
+Burundi,Baseline,18.905199615859512
+Burundi,Holt,5.842941544367243
+Burundi,Holt,4.6626521501346785
+Burundi,Holt,13.472355209369688
+Burundi,Random Forest,4.9013730692648
+Burundi,Random Forest,3.161591081773455
+Burundi,Random Forest,11.098809743304617
+Cameroon,Baseline,1.2140249596739963
+Cameroon,Baseline,4.049572351195671
+Cameroon,Baseline,11.839088959550395
+Cameroon,Holt,1.7943084592199547
+Cameroon,Holt,2.1356535564078993
+Cameroon,Holt,19.700175815831678
+Cameroon,Random Forest,1.448751353010792
+Cameroon,Random Forest,0.6178956276486266
+Cameroon,Random Forest,16.171029794750165
+Central African Republic,Baseline,23.370508054522922
+Central African Republic,Baseline,24.418895276180955
+Central African Republic,Baseline,22.8226005428078
+Central African Republic,Holt,14.577079327505771
+Central African Republic,Holt,14.476314891980591
+Central African Republic,Holt,11.946942185823543
+Central African Republic,Random Forest,25.46646449761041
+Central African Republic,Random Forest,29.908931046618065
+Central African Republic,Random Forest,32.07152795546197
+Chad,Baseline,1.9543016677687164
+Chad,Baseline,0.3836317135549872
+Chad,Baseline,5.2336315864223835
+Chad,Holt,0.0500654791235379
+Chad,Holt,4.173630329280146
+Chad,Holt,0.08165916995108663
+Chad,Random Forest,1.048793542245035
+Chad,Random Forest,1.0076670671454508
+Chad,Random Forest,4.881559419906801
+Comoros,Baseline,76.31578947368422
+Comoros,Baseline,80.0
+Comoros,Baseline,18.181818181818183
+Comoros,Holt,92.26324409280977
+Comoros,Holt,100.0
+Comoros,Holt,100.0
+Comoros,Random Forest,85.98796670077384
+Comoros,Random Forest,86.5464013385837
+Comoros,Random Forest,31.406603638579224
+Congo,Baseline,5.6426332288401255
+Congo,Baseline,5.515695067264574
+Congo,Baseline,5.853440571939231
+Congo,Holt,6.720894312329892
+Congo,Holt,7.039830010780045
+Congo,Holt,7.814961952031456
+Congo,Random Forest,2.2733001761552707
+Congo,Random Forest,2.8832973549125067
+Congo,Random Forest,10.92917506410646
+Cote d'Ivoire,Baseline,6.602575730092508
+Cote d'Ivoire,Baseline,9.100538441168682
+Cote d'Ivoire,Baseline,10.847545667041816
+Cote d'Ivoire,Holt,1.7776167190823084
+Cote d'Ivoire,Holt,0.29128755900937486
+Cote d'Ivoire,Holt,2.969439482004671
+Cote d'Ivoire,Random Forest,1.0841505631312687
+Cote d'Ivoire,Random Forest,2.4073797058197153
+Cote d'Ivoire,Random Forest,5.952253242189939
+Democratic Republic of Congo,Baseline,11.56761634652572
+Democratic Republic of Congo,Baseline,8.846041406436868
+Democratic Republic of Congo,Baseline,8.567810729756747
+Democratic Republic of Congo,Holt,13.831504009816628
+Democratic Republic of Congo,Holt,13.513162450411063
+Democratic Republic of Congo,Holt,15.58986055374865
+Democratic Republic of Congo,Random Forest,12.30604972430531
+Democratic Republic of Congo,Random Forest,14.201232943679129
+Democratic Republic of Congo,Random Forest,21.421158689953675
+Djibouti,Baseline,39.53488372093023
+Djibouti,Baseline,73.19587628865979
+Djibouti,Baseline,79.84496124031007
+Djibouti,Holt,34.46810392940872
+Djibouti,Holt,69.46409918757385
+Djibouti,Holt,75.9217579335252
+Djibouti,Random Forest,42.26425863849191
+Djibouti,Random Forest,78.47736138950117
+Djibouti,Random Forest,86.32385666027778
+Equatorial Guinea,Baseline,3.4574468085106385
+Equatorial Guinea,Baseline,5.2774018944519625
+Equatorial Guinea,Baseline,1.5189873417721518
+Equatorial Guinea,Holt,5.749375010950045
+Equatorial Guinea,Holt,9.941894425379513
+Equatorial Guinea,Holt,5.026063230982892
+Equatorial Guinea,Random Forest,2.784025740304835
+Equatorial Guinea,Random Forest,4.771736813100335
+Equatorial Guinea,Random Forest,0.8540435547558324
+Eritrea,Baseline,12.755102040816327
+Eritrea,Baseline,49.54337899543379
+Eritrea,Baseline,40.59139784946236
+Eritrea,Holt,17.426828717919577
+Eritrea,Holt,42.70256766116473
+Eritrea,Holt,26.943837902936934
+Eritrea,Random Forest,2.940621860956713
+Eritrea,Random Forest,57.84939449175893
+Eritrea,Random Forest,55.45434921396091
+Eswatini,Baseline,900.0
+Eswatini,Baseline,566.6666666666667
+Eswatini,Baseline,900.0
+Eswatini,Holt,1052.654571708939
+Eswatini,Holt,931.3470424138088
+Eswatini,Holt,1841.3865555324876
+Eswatini,Random Forest,462.1044120577984
+Eswatini,Random Forest,277.3068448020021
+Eswatini,Random Forest,489.64616059428863
+Ethiopia,Baseline,85.32307692307693
+Ethiopia,Baseline,111.03714085494043
+Ethiopia,Baseline,27.82258064516129
+Ethiopia,Holt,76.13478057473881
+Ethiopia,Holt,90.11074689119347
+Ethiopia,Holt,8.810294224751969
+Ethiopia,Random Forest,73.13085358309624
+Ethiopia,Random Forest,88.58694427017036
+Ethiopia,Random Forest,12.442484591588524
+Gabon,Baseline,2.6378896882494005
+Gabon,Baseline,3.3333333333333335
+Gabon,Baseline,4.918032786885246
+Gabon,Holt,0.4796163319683761
+Gabon,Holt,0.9523809169019971
+Gabon,Holt,1.405152179457823
+Gabon,Random Forest,0.10872907836194912
+Gabon,Random Forest,1.2969900587684908
+Gabon,Random Forest,2.4666121351668715
+Gambia,Baseline,1.0
+Gambia,Baseline,0.6688963210702341
+Gambia,Baseline,2.622950819672131
+Gambia,Holt,0.3529424948648246
+Gambia,Holt,2.046038378677434
+Gambia,Holt,1.3693383671792074
+Gambia,Random Forest,2.8650004167010934
+Gambia,Random Forest,3.1494817423064294
+Gambia,Random Forest,4.681328962719631
+Ghana,Baseline,3.7737548410339548
+Ghana,Baseline,3.6523929471032743
+Ghana,Baseline,1.865440721421625
+Ghana,Holt,3.1703143873043365
+Ghana,Holt,10.21950350777414
+Ghana,Holt,18.58367972262352
+Ghana,Random Forest,0.02058357939889533
+Ghana,Random Forest,0.774708210569379
+Ghana,Random Forest,1.8308061231348254
+Guinea,Baseline,1.1387163561076603
+Guinea,Baseline,5.156909524683428
+Guinea,Baseline,3.076092822450081
+Guinea,Holt,2.7335212145804744
+Guinea,Holt,1.7641809965790671
+Guinea,Holt,1.9122983521448083
+Guinea,Random Forest,0.3230252891165911
+Guinea,Random Forest,8.053594484273614
+Guinea,Random Forest,7.667740232537258
+Guinea-Bissau,Baseline,1.5439429928741093
+Guinea-Bissau,Baseline,1.0638297872340425
+Guinea-Bissau,Baseline,10.377358490566039
+Guinea-Bissau,Holt,1.543943136222572
+Guinea-Bissau,Holt,1.0638300426321954
+Guinea-Bissau,Holt,10.377358164115034
+Guinea-Bissau,Random Forest,1.7346894344306463
+Guinea-Bissau,Random Forest,2.083573235332265
+Guinea-Bissau,Random Forest,6.807434642070705
+Kenya,Baseline,1.1585874501807396
+Kenya,Baseline,2.012312781402187
+Kenya,Baseline,6.324666198172873
+Kenya,Holt,1.7594299705275849
+Kenya,Holt,3.203618445073648
+Kenya,Holt,8.032982178799271
+Kenya,Random Forest,2.012374563024233
+Kenya,Random Forest,3.6355177619105064
+Kenya,Random Forest,2.3530112680471076
+Liberia,Baseline,2.208835341365462
+Liberia,Baseline,0.5445881552076242
+Liberia,Baseline,5.293863439930855
+Liberia,Holt,5.289816070632336
+Liberia,Holt,16.74477218407276
+Liberia,Holt,20.37153552330233
+Liberia,Random Forest,4.162446716602456
+Liberia,Random Forest,10.300250624385207
+Liberia,Random Forest,9.428486960884888
+Madagascar,Baseline,4.70925470925471
+Madagascar,Baseline,2.1982414068745006
+Madagascar,Baseline,50.25775702752651
+Madagascar,Holt,19.411266368990216
+Madagascar,Holt,25.282180235796105
+Madagascar,Holt,34.770991649285165
+Madagascar,Random Forest,26.380485780388728
+Madagascar,Random Forest,30.47787031905822
+Madagascar,Random Forest,31.676031219000762
+Malawi,Baseline,1.488224245051293
+Malawi,Baseline,1.9152640742890308
+Malawi,Baseline,5.375185235080156
+Malawi,Holt,0.5057071824756563
+Malawi,Holt,0.05803843738551204
+Malawi,Holt,8.12340040830337
+Malawi,Random Forest,2.0090649506347984
+Malawi,Random Forest,4.1773482596106035
+Malawi,Random Forest,0.02430213321253966
+Mali,Baseline,3.782157548965433
+Mali,Baseline,20.891145758832785
+Mali,Baseline,3.7757858546168954
+Mali,Holt,1.4305885848019995
+Mali,Holt,15.412673040182174
+Mali,Holt,3.2784876832647143
+Mali,Random Forest,3.794617784250088
+Mali,Random Forest,22.302897582560725
+Mali,Random Forest,6.348095525156899
+Mauritania,Baseline,11.312217194570136
+Mauritania,Baseline,13.953488372093023
+Mauritania,Baseline,3.978779840848806
+Mauritania,Holt,1.6582178937077017
+Mauritania,Holt,36.450568035778744
+Mauritania,Holt,29.827741378241306
+Mauritania,Random Forest,4.772319730443297
+Mauritania,Random Forest,22.11115566435274
+Mauritania,Random Forest,9.744812383325433
+Mozambique,Baseline,4.409905163329821
+Mozambique,Baseline,9.510389036251105
+Mozambique,Baseline,11.114599686028258
+Mozambique,Holt,1.6280294139059879
+Mozambique,Holt,3.1553932865809853
+Mozambique,Holt,26.535097355999266
+Mozambique,Random Forest,3.274175620451193
+Mozambique,Random Forest,6.907198536236585
+Mozambique,Random Forest,30.2621561268817
+Namibia,Baseline,1.7241379310344827
+Namibia,Baseline,850.0
+Namibia,Baseline,62.857142857142854
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,24.776775056751852
+Namibia,Random Forest,627.8748340821573
+Namibia,Random Forest,16.57013745871682
+Niger,Baseline,2.9027752474646262
+Niger,Baseline,1.0551069030601194
+Niger,Baseline,10.410713285145963
+Niger,Holt,1.3287427897592907
+Niger,Holt,5.322455864408569
+Niger,Holt,2.7659526215692094
+Niger,Random Forest,6.1272513228817
+Niger,Random Forest,7.100836980434301
+Niger,Random Forest,18.304176401774026
+Nigeria,Baseline,2.1640575388608188
+Nigeria,Baseline,2.4146287728574576
+Nigeria,Baseline,11.525689489006627
+Nigeria,Holt,4.8116891086588005
+Nigeria,Holt,6.588908437634412
+Nigeria,Holt,16.70049782400237
+Nigeria,Random Forest,1.2121880028918208
+Nigeria,Random Forest,2.362231523681066
+Nigeria,Random Forest,14.803782602889209
+Rwanda,Baseline,1.145402481705377
+Rwanda,Baseline,1.0194329404268876
+Rwanda,Baseline,2.4795982423101064
+Rwanda,Holt,0.4063326964167632
+Rwanda,Holt,2.1357524820840075
+Rwanda,Holt,2.2068896477355655
+Rwanda,Random Forest,2.2056896208124335
+Rwanda,Random Forest,5.9027839426200535
+Rwanda,Random Forest,9.3779042032297
+Senegal,Baseline,23.117076808351978
+Senegal,Baseline,19.883720930232556
+Senegal,Baseline,34.85938521909745
+Senegal,Holt,33.701017395085444
+Senegal,Holt,4.087444554810656
+Senegal,Holt,0.5066583485477453
+Senegal,Random Forest,24.75805168621123
+Senegal,Random Forest,13.983172358237486
+Senegal,Random Forest,27.470722350156056
+Sierra Leone,Baseline,3.9559164733178656
+Sierra Leone,Baseline,12.33546446032343
+Sierra Leone,Baseline,4.589011925042589
+Sierra Leone,Holt,2.064965655832722
+Sierra Leone,Holt,0.676947108064638
+Sierra Leone,Holt,21.16695168321819
+Sierra Leone,Random Forest,0.13331529797661248
+Sierra Leone,Random Forest,6.768583575380605
+Sierra Leone,Random Forest,8.842085169177615
+Somalia,Baseline,5.628095452498874
+Somalia,Baseline,9.81067125645439
+Somalia,Baseline,12.956810631229235
+Somalia,Holt,8.054116476626652
+Somalia,Holt,14.447670055528164
+Somalia,Holt,19.669675134346818
+Somalia,Random Forest,2.479362196614882
+Somalia,Random Forest,3.665843614202507
+Somalia,Random Forest,3.5359887420428926
+South Africa,Baseline,336.231884057971
+South Africa,Baseline,281.0126582278481
+South Africa,Baseline,692.1052631578948
+South Africa,Holt,202.19935301659885
+South Africa,Holt,199.85520872345353
+South Africa,Holt,598.0359900042193
+South Africa,Random Forest,259.79603141532976
+South Africa,Random Forest,137.24364398031457
+South Africa,Random Forest,358.7307115236435
+South Sudan,Baseline,2.368489924103638
+South Sudan,Baseline,0.9245187436676799
+South Sudan,Baseline,9.627242152466367
+South Sudan,Holt,5.636139189477029
+South Sudan,Holt,5.9692036773396016
+South Sudan,Holt,21.38372880977627
+South Sudan,Random Forest,5.543473938128713
+South Sudan,Random Forest,4.339123020758155
+South Sudan,Random Forest,19.755302018422075
+Sudan,Baseline,8.258928571428571
+Sudan,Baseline,16.293279022403258
+Sudan,Baseline,21.724225495175215
+Sudan,Holt,4.423599071634878
+Sudan,Holt,6.877922417060199
+Sudan,Holt,10.79040267164936
+Sudan,Random Forest,0.06357477408514678
+Sudan,Random Forest,4.1509278409315025
+Sudan,Random Forest,6.113142431208312
+Tanzania,Baseline,0.5283505154639175
+Tanzania,Baseline,1.710526315789474
+Tanzania,Baseline,5.743243243243244
+Tanzania,Holt,1.0117393452656804
+Tanzania,Holt,2.8892560069327775
+Tanzania,Holt,7.545931744093447
+Tanzania,Random Forest,2.887375209301794
+Tanzania,Random Forest,6.9417603307853515
+Tanzania,Random Forest,13.082771557569645
+Togo,Baseline,8.431703204047219
+Togo,Baseline,12.609457092819614
+Togo,Baseline,7.855745037741125
+Togo,Holt,13.603147715246324
+Togo,Holt,33.15820185390393
+Togo,Holt,57.8976794889861
+Togo,Random Forest,8.076998864258677
+Togo,Random Forest,4.715973845573064
+Togo,Random Forest,6.294537979501369
+Uganda,Baseline,3.592500327782876
+Uganda,Baseline,0.9092619301436006
+Uganda,Baseline,14.648374203305606
+Uganda,Holt,6.532467653636524
+Uganda,Holt,20.27920741392395
+Uganda,Holt,39.67477474727877
+Uganda,Random Forest,4.885090485355736
+Uganda,Random Forest,1.6621727378234075
+Uganda,Random Forest,11.646934992580984
+Zambia,Baseline,1.9139945314441957
+Zambia,Baseline,2.375061850569025
+Zambia,Baseline,7.760635811126694
+Zambia,Holt,2.4127532564219276
+Zambia,Holt,3.3678903249310874
+Zambia,Holt,9.167723009854477
+Zambia,Random Forest,1.2863509858028463
+Zambia,Random Forest,0.10852551255667563
+Zambia,Random Forest,1.7303877780400851
+Zimbabwe,Baseline,110.83743842364532
+Zimbabwe,Baseline,70.9435846230654
+Zimbabwe,Baseline,16.02846492714334
+Zimbabwe,Holt,51.49469817926358
+Zimbabwe,Holt,22.608414512501245
+Zimbabwe,Holt,16.92920410235312
+Zimbabwe,Random Forest,57.894147623755245
+Zimbabwe,Random Forest,25.89288675110759
+Zimbabwe,Random Forest,17.252578506444525
+Angola,Baseline,5.59889857732905
+Angola,Baseline,16.275148273055006
+Angola,Baseline,29.736983360171763
+Angola,Holt,0.6070858922482997
+Angola,Holt,7.7751843469940765
+Angola,Holt,19.18583709972894
+Angola,Random Forest,5.311493861063146
+Angola,Random Forest,17.840752606682557
+Angola,Random Forest,33.59988813334147
+Benin,Baseline,0.15840477077897877
+Benin,Baseline,3.827519379844961
+Benin,Baseline,3.5987404408457038
+Benin,Holt,5.283264924247585
+Benin,Holt,6.831395269855261
+Benin,Holt,18.443544687610228
+Benin,Random Forest,5.213215073626625
+Benin,Random Forest,3.1983780904172905
+Benin,Random Forest,10.122845811371842
+Botswana,Baseline,28.57142857142857
+Botswana,Baseline,18.181818181818183
+Botswana,Baseline,80.0
+Botswana,Holt,55.6390686231901
+Botswana,Holt,82.440170574585
+Botswana,Holt,84.84205445570788
+Botswana,Random Forest,36.3899466648729
+Botswana,Random Forest,0.7327142587386991
+Botswana,Random Forest,104.17314807273326
+Burkina Faso,Baseline,1.9713811951114661
+Burkina Faso,Baseline,12.319797222368907
+Burkina Faso,Baseline,0.7709316918663719
+Burkina Faso,Holt,1.2835471774358602
+Burkina Faso,Holt,17.91730457113748
+Burkina Faso,Holt,10.273112689719275
+Burkina Faso,Random Forest,0.2770321534484434
+Burkina Faso,Random Forest,16.036824269938815
+Burkina Faso,Random Forest,7.803662240764039
+Burundi,Baseline,0.9109155473212907
+Burundi,Baseline,11.949512964741391
+Burundi,Baseline,11.181843343481871
+Burundi,Holt,6.916782153882195
+Burundi,Holt,1.9618598683198665
+Burundi,Holt,9.867145744488253
+Burundi,Random Forest,4.855365287564406
+Burundi,Random Forest,4.488988966055742
+Burundi,Random Forest,0.3146029939053664
+Cameroon,Baseline,2.801536044684936
+Cameroon,Baseline,12.896546624269762
+Cameroon,Baseline,9.119666692384847
+Cameroon,Holt,1.5534997031906759
+Cameroon,Holt,15.011462006930865
+Cameroon,Holt,12.4295965618865
+Cameroon,Random Forest,2.4952402218623275
+Cameroon,Random Forest,12.3904392634095
+Cameroon,Random Forest,8.127058789302353
+Central African Republic,Baseline,0.8497875531117219
+Central African Republic,Baseline,0.44411547002220575
+Central African Republic,Baseline,20.9907969453691
+Central African Republic,Holt,3.2187493096818134
+Central African Republic,Holt,2.6135964192344576
+Central African Republic,Holt,26.290195528167516
+Central African Republic,Random Forest,9.537310875073295
+Central African Republic,Random Forest,8.950594159301058
+Central African Republic,Random Forest,14.031422938936542
+Chad,Baseline,2.3845343764104108
+Chad,Baseline,3.344695355773328
+Chad,Baseline,1.3767118324759076
+Chad,Holt,4.208712748331423
+Chad,Holt,0.11639325624099531
+Chad,Holt,3.9292422572605803
+Chad,Random Forest,4.056389734101043
+Chad,Random Forest,0.7378365351573662
+Chad,Random Forest,1.8138009389482563
+Comoros,Baseline,15.555555555555555
+Comoros,Baseline,245.45454545454547
+Comoros,Baseline,46.15384615384615
+Comoros,Holt,61.898818261537144
+Comoros,Holt,17.896522030306468
+Comoros,Holt,66.18575744477255
+Comoros,Random Forest,64.00839536203685
+Comoros,Random Forest,48.71784303753841
+Comoros,Random Forest,32.56222842233673
+Congo,Baseline,0.13452914798206278
+Congo,Baseline,0.22341376228775692
+Congo,Baseline,0.6309148264984227
+Congo,Holt,1.5235214012299299
+Congo,Holt,4.234592174988095
+Congo,Holt,8.227391550474955
+Congo,Random Forest,4.97242086507374
+Congo,Random Forest,13.673098868381972
+Congo,Random Forest,23.2073929741265
+Cote d'Ivoire,Baseline,2.674552034601465
+Cote d'Ivoire,Baseline,4.545061033676738
+Cote d'Ivoire,Baseline,1.9736842105263157
+Cote d'Ivoire,Holt,3.7514343515784274
+Cote d'Ivoire,Holt,8.059908218347049
+Cote d'Ivoire,Holt,17.44310098606166
+Cote d'Ivoire,Random Forest,3.535866538340842
+Cote d'Ivoire,Random Forest,2.748389131427351
+Cote d'Ivoire,Random Forest,7.14322788902268
+Democratic Republic of Congo,Baseline,3.077577271640046
+Democratic Republic of Congo,Baseline,3.3922025991336224
+Democratic Republic of Congo,Baseline,10.34139402560455
+Democratic Republic of Congo,Holt,1.477336933179282
+Democratic Republic of Congo,Holt,0.18195324630755605
+Democratic Republic of Congo,Holt,5.202369431564368
+Democratic Republic of Congo,Random Forest,3.884457676688834
+Democratic Republic of Congo,Random Forest,6.007740338420059
+Democratic Republic of Congo,Random Forest,15.506001003818115
+Djibouti,Baseline,55.670103092783506
+Djibouti,Baseline,66.66666666666666
+Djibouti,Baseline,63.559322033898304
+Djibouti,Holt,61.121062246321664
+Djibouti,Holt,69.31378411398033
+Djibouti,Holt,64.86621409757393
+Djibouti,Random Forest,69.10139179028103
+Djibouti,Random Forest,75.08559289657309
+Djibouti,Random Forest,75.15066941742529
+Equatorial Guinea,Baseline,1.7591339648173208
+Equatorial Guinea,Baseline,4.810126582278481
+Equatorial Guinea,Baseline,5.4088050314465415
+Equatorial Guinea,Holt,3.7663503218311147
+Equatorial Guinea,Holt,1.0548535255443197
+Equatorial Guinea,Holt,0.18867741107771177
+Equatorial Guinea,Random Forest,1.0966000465954993
+Equatorial Guinea,Random Forest,5.1236234090440345
+Equatorial Guinea,Random Forest,5.138348624469535
+Eritrea,Baseline,55.25114155251142
+Eritrea,Baseline,47.31182795698925
+Eritrea,Baseline,7.109004739336493
+Eritrea,Holt,46.39252942746078
+Eritrea,Holt,32.36771665567334
+Eritrea,Holt,27.195955911880855
+Eritrea,Random Forest,56.35916685654042
+Eritrea,Random Forest,52.45801451855245
+Eritrea,Random Forest,26.795360189368562
+Eswatini,Baseline,33.33333333333333
+Eswatini,Baseline,0.0
+Eswatini,Baseline,60.0
+Eswatini,Holt,173.7113099069738
+Eswatini,Holt,275.2726896102764
+Eswatini,Holt,35.99136574403687
+Eswatini,Random Forest,17.189931115636536
+Eswatini,Random Forest,65.10473379413062
+Eswatini,Random Forest,27.798007141649293
+Ethiopia,Baseline,13.875262789067975
+Ethiopia,Baseline,31.02716468590832
+Ethiopia,Baseline,19.16428304937197
+Ethiopia,Holt,1.4054316604970014
+Ethiopia,Holt,49.53781990669627
+Ethiopia,Holt,51.70583580192694
+Ethiopia,Random Forest,25.908461622410943
+Ethiopia,Random Forest,51.006514891208674
+Ethiopia,Random Forest,39.466128558643106
+Gabon,Baseline,0.7142857142857143
+Gabon,Baseline,2.3419203747072603
+Gabon,Baseline,2.570093457943925
+Gabon,Holt,1.9047618976661136
+Gabon,Holt,2.810304442669245
+Gabon,Holt,5.140186908924691
+Gabon,Random Forest,1.666979019165448
+Gabon,Random Forest,3.0594545321154416
+Gabon,Random Forest,4.769890604711572
+Gambia,Baseline,0.33444816053511706
+Gambia,Baseline,1.639344262295082
+Gambia,Baseline,3.0694668820678515
+Gambia,Holt,1.6722435312887383
+Gambia,Holt,0.98361190236242
+Gambia,Holt,0.8077623411494133
+Gambia,Random Forest,4.086827304822471
+Gambia,Random Forest,7.3074770742559885
+Gambia,Random Forest,14.583041562938782
+Ghana,Baseline,0.11694854264123786
+Ghana,Baseline,1.8389178675625495
+Ghana,Baseline,2.374043787918755
+Ghana,Holt,3.886290147670013
+Ghana,Holt,9.247635225751822
+Ghana,Holt,13.426536779693823
+Ghana,Random Forest,1.025047901743254
+Ghana,Random Forest,2.5200827140235122
+Ghana,Random Forest,2.6770430399587872
+Guinea,Baseline,6.368140943292347
+Guinea,Baseline,4.263356718834323
+Guinea,Baseline,11.665542818610925
+Guinea,Holt,4.833166698048675
+Guinea,Holt,1.2541555852341177
+Guinea,Holt,6.831283394464076
+Guinea,Random Forest,8.43323199364954
+Guinea,Random Forest,8.393772050097976
+Guinea,Random Forest,18.363050086623232
+Guinea-Bissau,Baseline,0.4728132387706856
+Guinea-Bissau,Baseline,11.740041928721174
+Guinea-Bissau,Baseline,18.013631937682568
+Guinea-Bissau,Holt,2.0094562260253492
+Guinea-Bissau,Holt,14.465408756610481
+Guinea-Bissau,Holt,21.81110023407532
+Guinea-Bissau,Random Forest,2.081091462837329
+Guinea-Bissau,Random Forest,13.709325788074914
+Guinea-Bissau,Random Forest,19.221572919626677
+Kenya,Baseline,0.8637324267205734
+Kenya,Baseline,5.2266338721011945
+Kenya,Baseline,7.541348873082526
+Kenya,Holt,1.3623765647268158
+Kenya,Holt,6.180032329648134
+Kenya,Holt,8.936518290128287
+Kenya,Random Forest,1.809003234445765
+Kenya,Random Forest,0.25726126659722937
+Kenya,Random Forest,0.9583534617410903
+Liberia,Baseline,1.7018379850238259
+Liberia,Baseline,3.1547104580812446
+Liberia,Baseline,14.86417221937468
+Liberia,Holt,11.570127563224927
+Liberia,Holt,13.714065814419229
+Liberia,Holt,43.73342926887033
+Liberia,Random Forest,2.5963174058456655
+Liberia,Random Forest,2.292843873049978
+Liberia,Random Forest,16.831475944236786
+Madagascar,Baseline,2.3980815347721824
+Madagascar,Baseline,52.49489349285089
+Madagascar,Baseline,61.36075949367089
+Madagascar,Holt,15.407591616033676
+Madagascar,Holt,40.72939223241515
+Madagascar,Holt,49.27036008936336
+Madagascar,Random Forest,7.9784200354710215
+Madagascar,Random Forest,57.72999351275667
+Madagascar,Random Forest,67.23542857873387
+Malawi,Baseline,0.4207777132907719
+Malawi,Baseline,6.762764380978041
+Malawi,Baseline,7.1754291845493565
+Malawi,Holt,1.0737085858715598
+Malawi,Holt,9.53792256497476
+Malawi,Holt,11.319742331784937
+Malawi,Random Forest,1.0576181082482783
+Malawi,Random Forest,9.511348547659829
+Malawi,Random Forest,11.192592827563093
+Mali,Baseline,16.485481333142612
+Mali,Baseline,0.006139489194499017
+Mali,Baseline,13.482441471571907
+Mali,Holt,12.079817116870132
+Mali,Holt,7.5699898385953395
+Mali,Holt,0.6061878546432713
+Mali,Random Forest,11.953954780354769
+Mali,Random Forest,7.706935017800511
+Mali,Random Forest,1.1608531534988438
+Mauritania,Baseline,28.488372093023255
+Mauritania,Baseline,17.24137931034483
+Mauritania,Baseline,177.9874213836478
+Mauritania,Holt,35.26650379028184
+Mauritania,Holt,28.467926088331204
+Mauritania,Holt,216.56062243235706
+Mauritania,Random Forest,20.655326523156763
+Mauritania,Random Forest,7.354580739937091
+Mauritania,Random Forest,150.75066657961247
+Mozambique,Baseline,4.885057471264368
+Mozambique,Baseline,14.868804664723031
+Mozambique,Baseline,10.475920947125134
+Mozambique,Holt,0.2597258099339158
+Mozambique,Holt,22.377214757857182
+Mozambique,Holt,22.319702104118477
+Mozambique,Random Forest,1.4659949744096412
+Mozambique,Random Forest,19.046416412777205
+Mozambique,Random Forest,16.84995626025994
+Namibia,Baseline,866.6666666666666
+Namibia,Baseline,65.71428571428571
+Namibia,Baseline,314.2857142857143
+Namibia,Holt,53.391993091039204
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,875.2313398948507
+Namibia,Random Forest,81.41122651294933
+Namibia,Random Forest,382.0635515152013
+Niger,Baseline,1.9029054116773414
+Niger,Baseline,7.732391998655236
+Niger,Baseline,3.7973944032248643
+Niger,Holt,3.7741573552797476
+Niger,Holt,4.458635408457279
+Niger,Holt,1.2627780538577111
+Niger,Random Forest,2.0214748571537804
+Niger,Random Forest,9.390580777627473
+Niger,Random Forest,8.970008193453241
+Nigeria,Baseline,0.2561136814276272
+Nigeria,Baseline,9.568704215083617
+Nigeria,Baseline,5.06707345841131
+Nigeria,Holt,2.2465060084449298
+Nigeria,Holt,12.447594382925303
+Nigeria,Holt,9.217084130349948
+Nigeria,Random Forest,1.4765726680202282
+Nigeria,Random Forest,7.637546343783253
+Nigeria,Random Forest,2.944269803689887
+Rwanda,Baseline,0.12742911755336095
+Rwanda,Baseline,1.349654739485248
+Rwanda,Baseline,3.677597303095311
+Rwanda,Holt,1.549062579428289
+Rwanda,Holt,1.4146892985433057
+Rwanda,Holt,0.3530164797709164
+Rwanda,Random Forest,4.784510525557781
+Rwanda,Random Forest,8.304534310605991
+Rwanda,Random Forest,14.398166815091082
+Sao Tome and Principe,Baseline,100.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Random Forest,68.0601131732805
+Senegal,Baseline,55.93023255813954
+Senegal,Baseline,75.40876389797253
+Senegal,Baseline,45.36585365853659
+Senegal,Holt,33.07687367760914
+Senegal,Holt,43.436829794163486
+Senegal,Holt,13.678917498679807
+Senegal,Random Forest,22.783665244820007
+Senegal,Random Forest,50.02278613333012
+Senegal,Random Forest,22.777886147649358
+Sierra Leone,Baseline,8.060674439012159
+Sierra Leone,Baseline,8.21976149914821
+Sierra Leone,Baseline,1.8431001890359167
+Sierra Leone,Holt,3.785884421436921
+Sierra Leone,Holt,15.481260612772015
+Sierra Leone,Holt,10.243383669672953
+Sierra Leone,Random Forest,6.50218544012824
+Sierra Leone,Random Forest,10.498371992121708
+Sierra Leone,Random Forest,0.23209601106168992
+Somalia,Baseline,4.4320137693631665
+Somalia,Baseline,7.76578073089701
+Somalia,Baseline,9.235798937474458
+Somalia,Holt,6.322845684511817
+Somalia,Holt,11.41552595094117
+Somalia,Holt,14.62316289698703
+Somalia,Random Forest,2.639697584613252
+Somalia,Random Forest,6.6202817532123275
+Somalia,Random Forest,8.0054283557736
+South Africa,Baseline,12.658227848101266
+South Africa,Baseline,81.57894736842105
+South Africa,Baseline,23.214285714285715
+South Africa,Holt,116.81751615169269
+South Africa,Holt,383.71807118020297
+South Africa,Holt,250.6069577448518
+South Africa,Random Forest,4.180333028820246
+South Africa,Random Forest,149.17032175301935
+South Africa,Random Forest,59.57017001354856
+South Sudan,Baseline,3.216818642350557
+South Sudan,Baseline,7.0908071748878925
+South Sudan,Baseline,13.416444048679132
+South Sudan,Holt,1.529592837807842
+South Sudan,Holt,9.468446696670966
+South Sudan,Holt,16.475413520661718
+South Sudan,Random Forest,8.268579003116422
+South Sudan,Random Forest,2.3742745184088436
+South Sudan,Random Forest,1.7309488925716658
+Sudan,Baseline,8.757637474541752
+Sudan,Baseline,14.677501269680041
+Sudan,Baseline,22.383922383922382
+Sudan,Holt,0.2614927220059923
+Sudan,Holt,2.108834784123009
+Sudan,Holt,0.48423095656404586
+Sudan,Random Forest,6.356003403540976
+Sudan,Random Forest,11.706874951532583
+Sudan,Random Forest,19.68252452535946
+Tanzania,Baseline,1.1884550084889642
+Tanzania,Baseline,5.2425919895799415
+Tanzania,Baseline,7.4537865235539655
+Tanzania,Holt,1.2835909712550737
+Tanzania,Holt,5.294311821748121
+Tanzania,Holt,7.465708701675471
+Tanzania,Random Forest,1.0500647013979165
+Tanzania,Random Forest,6.047802464960014
+Tanzania,Random Forest,10.179655396559854
+Togo,Baseline,3.852889667250438
+Togo,Baseline,0.5311713726586526
+Togo,Baseline,0.338409475465313
+Togo,Holt,4.90367850946602
+Togo,Holt,17.305005430708672
+Togo,Holt,25.04230295483906
+Togo,Random Forest,1.8549733305204554
+Togo,Random Forest,5.60644617449483
+Togo,Random Forest,7.589107629720347
+Uganda,Baseline,4.345644948893209
+Uganda,Baseline,17.608296424327534
+Uganda,Baseline,12.524372061016173
+Uganda,Holt,14.550588934897208
+Uganda,Holt,35.18831597068199
+Uganda,Holt,40.521546164560554
+Uganda,Random Forest,11.971156746720252
+Uganda,Random Forest,30.6587948936743
+Uganda,Random Forest,31.19298062838787
+Zambia,Baseline,0.47006432459178626
+Zambia,Baseline,5.9607293127629735
+Zambia,Baseline,7.877261277765056
+Zambia,Holt,1.43493310387538
+Zambia,Holt,2.36091646685841
+Zambia,Holt,2.5875889389294358
+Zambia,Random Forest,1.3252310471735882
+Zambia,Random Forest,1.9136642345761197
+Zambia,Random Forest,0.486605236974995
+Zimbabwe,Baseline,18.92161757363954
+Zimbabwe,Baseline,44.967807522873606
+Zimbabwe,Baseline,85.38812785388129
+Zimbabwe,Holt,13.818308354948009
+Zimbabwe,Holt,23.343005598091423
+Zimbabwe,Holt,156.22318416107717
+Zimbabwe,Random Forest,34.51644878361545
+Zimbabwe,Random Forest,57.84432914399039
+Zimbabwe,Random Forest,41.03321615434361
+Angola,Baseline,11.30945458774276
+Angola,Baseline,25.569706729127017
+Angola,Baseline,24.810213940648723
+Angola,Holt,6.995073898253319
+Angola,Holt,18.239745394739078
+Angola,Holt,13.65833204410013
+Angola,Random Forest,8.01582884754859
+Angola,Random Forest,19.77501337927272
+Angola,Random Forest,15.70792365716425
+Benin,Baseline,3.9922480620155043
+Benin,Baseline,3.4457939721097617
+Benin,Baseline,1.919210382014257
+Benin,Holt,4.156976416129474
+Benin,Holt,3.13990156780853
+Benin,Holt,1.453117205889215
+Benin,Random Forest,5.116376182611511
+Benin,Random Forest,2.198014566961759
+Benin,Random Forest,0.8488475776342024
+Botswana,Baseline,36.36363636363637
+Botswana,Baseline,40.0
+Botswana,Baseline,16.666666666666664
+Botswana,Holt,75.35885567601231
+Botswana,Holt,68.15038573941287
+Botswana,Holt,92.0927408263322
+Botswana,Random Forest,24.075732526264204
+Botswana,Random Forest,27.684602014234816
+Botswana,Random Forest,43.36690605925
+Burkina Faso,Baseline,14.014891482283359
+Burkina Faso,Baseline,2.689296599533855
+Burkina Faso,Baseline,0.9308834266244829
+Burkina Faso,Holt,15.709985753686272
+Burkina Faso,Holt,6.526026422260182
+Burkina Faso,Holt,6.789973231309462
+Burkina Faso,Random Forest,15.306455416482873
+Burkina Faso,Random Forest,5.595716780527981
+Burkina Faso,Random Forest,5.655131641592492
+Burundi,Baseline,11.14007408423652
+Burundi,Baseline,10.365347356767229
+Burundi,Baseline,9.361880772460117
+Burundi,Holt,10.330634852310384
+Burundi,Holt,8.732354766752406
+Burundi,Holt,6.884969724407404
+Burundi,Random Forest,11.449117047212729
+Burundi,Random Forest,10.057057599386905
+Burundi,Random Forest,7.781976699408079
+Cameroon,Baseline,15.270280263255195
+Cameroon,Baseline,11.596327443870072
+Cameroon,Baseline,10.337272087017764
+Cameroon,Holt,17.644013837337987
+Cameroon,Holt,16.5496488318713
+Cameroon,Holt,17.873072845875747
+Cameroon,Random Forest,16.922951448458075
+Cameroon,Random Forest,14.042375363093107
+Cameroon,Random Forest,12.613009071535014
+Central African Republic,Baseline,1.2830002467308166
+Central African Republic,Baseline,21.656549833561776
+Central African Republic,Baseline,21.564399137424033
+Central African Republic,Holt,4.78125144687706
+Central African Republic,Holt,28.644660357941387
+Central African Republic,Holt,32.77752377608716
+Central African Republic,Random Forest,0.47362391870762416
+Central African Republic,Random Forest,19.84574978246135
+Central African Republic,Random Forest,19.76306485224198
+Chad,Baseline,5.595796051697202
+Chad,Baseline,3.6736468371857107
+Chad,Baseline,3.638735865468252
+Chad,Holt,2.6609236889531824
+Chad,Holt,0.9441559268649998
+Chad,Holt,2.6045027023170673
+Chad,Random Forest,13.435368816600391
+Chad,Random Forest,18.490815291391897
+Chad,Random Forest,23.119777486777163
+Comoros,Baseline,309.09090909090907
+Comoros,Baseline,73.07692307692307
+Comoros,Baseline,13.461538461538462
+Comoros,Holt,159.9040075028803
+Comoros,Holt,5.410772090873905
+Comoros,Holt,60.39046598571397
+Comoros,Random Forest,201.5956560681181
+Comoros,Random Forest,65.15283372892486
+Comoros,Random Forest,38.27865109985851
+Congo,Baseline,0.3574620196604111
+Congo,Baseline,0.4957187922487607
+Congo,Baseline,0.26833631484794274
+Congo,Holt,2.6524026073107674
+Congo,Holt,6.015002303286894
+Congo,Holt,7.673749189099167
+Congo,Random Forest,0.47487756413503707
+Congo,Random Forest,1.8291317602342108
+Congo,Random Forest,5.491542719474688
+Cote d'Ivoire,Baseline,1.921911522811878
+Cote d'Ivoire,Baseline,0.7201280227596016
+Cote d'Ivoire,Baseline,1.6600861450107682
+Cote d'Ivoire,Holt,0.7012381778167095
+Cote d'Ivoire,Holt,6.107752822779363
+Cote d'Ivoire,Holt,9.81694232854305
+Cote d'Ivoire,Random Forest,1.9587193766450708
+Cote d'Ivoire,Random Forest,1.2359138832212566
+Cote d'Ivoire,Random Forest,1.8254723304436917
+Democratic Republic of Congo,Baseline,0.3052315894701766
+Democratic Republic of Congo,Baseline,7.046941678520626
+Democratic Republic of Congo,Baseline,7.468867816748544
+Democratic Republic of Congo,Holt,0.955175842960641
+Democratic Republic of Congo,Holt,4.356697905003302
+Democratic Republic of Congo,Holt,3.417596724859832
+Democratic Republic of Congo,Random Forest,4.365166030165125
+Democratic Republic of Congo,Random Forest,4.292341499502114
+Democratic Republic of Congo,Random Forest,9.318563174254349
+Djibouti,Baseline,24.8062015503876
+Djibouti,Baseline,17.796610169491526
+Djibouti,Baseline,19.753086419753085
+Djibouti,Holt,17.72283685696843
+Djibouti,Holt,1.5869460842290213
+Djibouti,Holt,64.94771889416019
+Djibouti,Random Forest,45.107973693396055
+Djibouti,Random Forest,48.623396779912156
+Djibouti,Random Forest,46.7548545061184
+Equatorial Guinea,Baseline,6.455696202531645
+Equatorial Guinea,Baseline,7.044025157232705
+Equatorial Guinea,Baseline,7.625
+Equatorial Guinea,Holt,4.763490830165265
+Equatorial Guinea,Holt,3.680900064092004
+Equatorial Guinea,Holt,2.611841682594644
+Equatorial Guinea,Random Forest,6.574697216624847
+Equatorial Guinea,Random Forest,6.472722716929289
+Equatorial Guinea,Random Forest,4.64253810987185
+Eritrea,Baseline,17.741935483870968
+Eritrea,Baseline,107.58293838862558
+Eritrea,Baseline,38.607594936708864
+Eritrea,Holt,7.192385172264819
+Eritrea,Holt,82.93260689183845
+Eritrea,Holt,35.04154238113397
+Eritrea,Random Forest,4.2143568315702575
+Eritrea,Random Forest,46.28740128128422
+Eritrea,Random Forest,6.987634082232673
+Eswatini,Baseline,50.0
+Eswatini,Baseline,40.0
+Eswatini,Baseline,25.0
+Eswatini,Holt,10.281197382688202
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Random Forest,55.71620102363881
+Eswatini,Random Forest,28.741023973947367
+Eswatini,Random Forest,13.201108776796522
+Ethiopia,Baseline,39.431239388794566
+Ethiopia,Baseline,29.013804253202334
+Ethiopia,Baseline,45.99810785241249
+Ethiopia,Holt,48.642112276408426
+Ethiopia,Holt,50.6039711568771
+Ethiopia,Holt,70.63479640984148
+Ethiopia,Random Forest,44.061336922842614
+Ethiopia,Random Forest,39.87525626223861
+Ethiopia,Random Forest,57.05635002911227
+Gabon,Baseline,1.639344262295082
+Gabon,Baseline,1.8691588785046727
+Gabon,Baseline,2.3255813953488373
+Gabon,Holt,0.9367680591498382
+Gabon,Holt,0.4672895664366606
+Gabon,Holt,0.23255792468093164
+Gabon,Random Forest,0.2115688091333836
+Gabon,Random Forest,4.680012157476969
+Gabon,Random Forest,10.766747240454672
+Gambia,Baseline,1.9672131147540985
+Gambia,Baseline,3.392568659127625
+Gambia,Baseline,4.472843450479233
+Gambia,Holt,0.7420225149708765
+Gambia,Holt,0.9778149957694932
+Gambia,Holt,0.891216023371261
+Gambia,Random Forest,2.8279114421589004
+Gambia,Random Forest,5.036113003693322
+Gambia,Random Forest,6.638552392500345
+Ghana,Baseline,1.7239855008398906
+Ghana,Baseline,2.2597379759078517
+Ghana,Baseline,3.0271307685597137
+Ghana,Holt,1.6090532584802066
+Ghana,Holt,2.031126542654451
+Ghana,Holt,2.6869059524163417
+Ghana,Random Forest,0.8971113176750093
+Ghana,Random Forest,1.8798706649662937
+Ghana,Random Forest,2.465162616454073
+Guinea,Baseline,1.978773160640403
+Guinea,Baseline,4.980252384163376
+Guinea,Baseline,5.980744918798017
+Guinea,Holt,3.7326594650019334
+Guinea,Holt,1.2234450816534546
+Guinea,Holt,0.2918287189711859
+Guinea,Random Forest,9.614542124435864
+Guinea,Random Forest,8.843870097283936
+Guinea,Random Forest,10.99158666168302
+Guinea-Bissau,Baseline,11.320754716981133
+Guinea-Bissau,Baseline,17.62414800389484
+Guinea-Bissau,Baseline,17.3828125
+Guinea-Bissau,Holt,10.901467605206951
+Guinea-Bissau,Holt,16.845180297373798
+Guinea-Bissau,Holt,16.21093772992026
+Guinea-Bissau,Random Forest,8.80148885297552
+Guinea-Bissau,Random Forest,14.107960618270138
+Guinea-Bissau,Random Forest,10.619233027405528
+Kenya,Baseline,4.400913562895291
+Kenya,Baseline,6.7357956980032565
+Kenya,Baseline,7.857082380831429
+Kenya,Holt,4.809149015456204
+Kenya,Holt,7.532325355607594
+Kenya,Holt,9.0375122138021
+Kenya,Random Forest,3.723475958522872
+Kenya,Random Forest,4.363647298392543
+Kenya,Random Forest,2.9279480056348888
+Liberia,Baseline,4.775280898876404
+Liberia,Baseline,12.942080984110712
+Liberia,Baseline,14.586583463338535
+Liberia,Holt,1.7130543083586969
+Liberia,Holt,24.984569066975073
+Liberia,Holt,31.214654617677954
+Liberia,Random Forest,14.46858731595077
+Liberia,Random Forest,10.452219574137985
+Liberia,Random Forest,15.907474158498664
+Madagascar,Baseline,51.327691858768596
+Madagascar,Baseline,60.41139240506329
+Madagascar,Baseline,45.137594561999784
+Madagascar,Holt,48.95202850214234
+Madagascar,Holt,57.24755978724902
+Madagascar,Holt,39.046432013061015
+Madagascar,Random Forest,50.74198529049004
+Madagascar,Random Forest,59.16157072688223
+Madagascar,Random Forest,42.18049658042186
+Malawi,Baseline,7.153442004580358
+Malawi,Baseline,7.564377682403434
+Malawi,Baseline,8.411960132890366
+Malawi,Holt,7.5441196797736545
+Malawi,Holt,8.342274766047625
+Malawi,Holt,9.568106435660113
+Malawi,Random Forest,6.195199410024653
+Malawi,Random Forest,5.19183320063931
+Malawi,Random Forest,3.059641849956989
+Mali,Baseline,14.157662082514735
+Mali,Baseline,2.578037904124861
+Mali,Baseline,2.066260418855502
+Mali,Holt,28.309184233593975
+Mali,Holt,34.69899582708776
+Mali,Holt,50.50080433031787
+Mali,Random Forest,23.94595154881812
+Mali,Random Forest,20.57411307877159
+Mali,Random Forest,23.435434031703974
+Mauritania,Baseline,8.753315649867375
+Mauritania,Baseline,116.35220125786164
+Mauritania,Baseline,4.178272980501393
+Mauritania,Holt,5.1758983587325895
+Mauritania,Holt,151.53461452111662
+Mauritania,Holt,12.358478374576318
+Mauritania,Random Forest,13.974568431745386
+Mauritania,Random Forest,156.91846406987378
+Mauritania,Random Forest,11.5800526418735
+Mozambique,Baseline,18.833819241982507
+Mozambique,Baseline,14.645535587943964
+Mozambique,Baseline,14.21257229543946
+Mozambique,Holt,22.79883378916563
+Mozambique,Holt,22.984764809628363
+Mozambique,Holt,26.784867646174938
+Mozambique,Random Forest,22.285658709639794
+Mozambique,Random Forest,22.196452103283136
+Mozambique,Random Forest,24.90768496817952
+Namibia,Baseline,82.85714285714286
+Namibia,Baseline,57.14285714285714
+Namibia,Baseline,78.57142857142857
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,73.65096476481683
+Namibia,Random Forest,45.64621348984618
+Namibia,Random Forest,74.32710948712258
+Niger,Baseline,9.4553706505295
+Niger,Baseline,5.593854063212012
+Niger,Baseline,7.134647434055514
+Niger,Holt,7.453178361207286
+Niger,Holt,2.019360780151605
+Niger,Holt,2.1558486716420675
+Niger,Random Forest,16.539238362936786
+Niger,Random Forest,20.778678021325074
+Niger,Random Forest,29.06715085413076
+Nigeria,Baseline,9.336502594166497
+Nigeria,Baseline,4.823312941324485
+Nigeria,Baseline,3.267054536154977
+Nigeria,Holt,10.80146864996339
+Nigeria,Holt,7.520187821356027
+Nigeria,Holt,7.1859609921769305
+Nigeria,Random Forest,10.854011999478386
+Nigeria,Random Forest,10.618140427372444
+Nigeria,Random Forest,15.807419241936344
+Rwanda,Baseline,1.4752040175768988
+Rwanda,Baseline,3.800183879865155
+Rwanda,Baseline,5.194805194805195
+Rwanda,Holt,0.7849450217144947
+Rwanda,Holt,2.5858566245129824
+Rwanda,Holt,3.465558892295195
+Rwanda,Random Forest,1.861890384401623
+Rwanda,Random Forest,3.7598212998841385
+Rwanda,Random Forest,3.4182873817875237
+Sao Tome and Principe,Baseline,100.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Random Forest,92.08517490019707
+Senegal,Baseline,12.49182472204055
+Senegal,Baseline,6.775067750677506
+Senegal,Baseline,0.058105752469494475
+Senegal,Holt,18.36902353846983
+Senegal,Holt,8.032716450791934
+Senegal,Holt,7.976153802290893
+Senegal,Random Forest,4.481085329194358
+Senegal,Random Forest,14.054905497671069
+Senegal,Random Forest,5.841474519054606
+Sierra Leone,Baseline,15.066013628620103
+Sierra Leone,Baseline,5.753780718336484
+Sierra Leone,Baseline,2.6482792287039296
+Sierra Leone,Holt,21.9122655861067
+Sierra Leone,Holt,20.947542204565607
+Sierra Leone,Holt,26.189894563604167
+Sierra Leone,Random Forest,21.062880725311082
+Sierra Leone,Random Forest,16.031771991098836
+Sierra Leone,Random Forest,16.269029632439526
+Somalia,Baseline,3.488372093023256
+Somalia,Baseline,5.026563138536984
+Somalia,Baseline,6.704134885588117
+Somalia,Holt,0.9454545175250862
+Somalia,Holt,3.699758454507132
+Somalia,Holt,6.15414026421417
+Somalia,Random Forest,3.1762243764670157
+Somalia,Random Forest,8.820034231256278
+Somalia,Random Forest,13.682893217158798
+South Africa,Baseline,107.89473684210526
+South Africa,Baseline,41.07142857142857
+South Africa,Baseline,172.41379310344826
+South Africa,Holt,273.56280884986705
+South Africa,Holt,156.74315794555568
+South Africa,Holt,402.06368805542365
+South Africa,Random Forest,133.99742467904682
+South Africa,Random Forest,42.78300229146514
+South Africa,Random Forest,189.4402976732229
+South Sudan,Baseline,10.650224215246636
+South Sudan,Baseline,17.186108637577917
+South Sudan,Baseline,17.850746268656717
+South Sudan,Holt,11.787817013746887
+South Sudan,Holt,19.97942763264333
+South Sudan,Holt,22.25744844289606
+South Sudan,Random Forest,12.247773398512043
+South Sudan,Random Forest,21.739744691808422
+South Sudan,Random Forest,26.786271788327536
+Sudan,Baseline,6.488065007618079
+Sudan,Baseline,14.934164934164935
+Sudan,Baseline,19.110378912685338
+Sudan,Holt,1.7257255075133582
+Sudan,Holt,0.009659065189964976
+Sudan,Holt,2.2048810846407614
+Sudan,Random Forest,4.056022899142774
+Sudan,Random Forest,12.338256336932737
+Sudan,Random Forest,16.236498547380123
+Tanzania,Baseline,4.102898078801694
+Tanzania,Baseline,6.340687736036574
+Tanzania,Baseline,7.604219773324444
+Tanzania,Holt,3.7118108238237615
+Tanzania,Holt,5.2751444060521955
+Tanzania,Holt,5.878691193724594
+Tanzania,Random Forest,4.387958268810163
+Tanzania,Random Forest,7.776304901571816
+Tanzania,Random Forest,10.68563010700607
+Togo,Baseline,4.221414593234554
+Togo,Baseline,3.3840947546531304
+Togo,Baseline,2.863623476041962
+Togo,Holt,7.911657822142147
+Togo,Holt,10.829103161101331
+Togo,Holt,14.091295602134455
+Togo,Random Forest,8.401139777109856
+Togo,Random Forest,9.891558633626325
+Togo,Random Forest,10.1027316747085
+Uganda,Baseline,13.865183104677541
+Uganda,Baseline,8.550292464732195
+Uganda,Baseline,9.071729957805907
+Uganda,Holt,21.677832642315956
+Uganda,Holt,25.13973987221414
+Uganda,Holt,33.81401381249304
+Uganda,Random Forest,11.47486881971966
+Uganda,Random Forest,3.903818418990391
+Uganda,Random Forest,2.658085346989093
+Zambia,Baseline,5.5165965404394575
+Zambia,Baseline,7.442179986260592
+Zambia,Baseline,8.48992528865746
+Zambia,Holt,5.0724636740693425
+Zambia,Holt,6.572017238782696
+Zambia,Holt,7.199456410654157
+Zambia,Random Forest,4.839969372946377
+Zambia,Random Forest,5.752151590252137
+Zambia,Random Forest,3.6523520791302575
+Zimbabwe,Baseline,32.124703490342256
+Zimbabwe,Baseline,128.65296803652967
+Zimbabwe,Baseline,113.99572649572649
+Zimbabwe,Holt,25.21852146135881
+Zimbabwe,Holt,149.4538804205512
+Zimbabwe,Holt,131.1571103945252
+Zimbabwe,Random Forest,25.479607593917446
+Zimbabwe,Random Forest,159.34164067556716
+Zimbabwe,Random Forest,145.24432206639003
+Angola,Baseline,16.078661006197237
+Angola,Baseline,15.222320812382925
+Angola,Baseline,6.364029933823984
+Angola,Holt,9.758693353209775
+Angola,Holt,1.2782280407592166
+Angola,Holt,33.34310314909054
+Angola,Random Forest,19.203563561448792
+Angola,Random Forest,21.340068751879706
+Angola,Random Forest,1.4546900401669336
+Benin,Baseline,7.152496626180836
+Benin,Baseline,5.684518369585085
+Benin,Baseline,3.94842868654311
+Benin,Holt,10.85919903169813
+Benin,Holt,13.215133898182183
+Benin,Holt,8.501207996625096
+Benin,Random Forest,9.916573149102108
+Benin,Random Forest,6.594381055250842
+Benin,Random Forest,4.898200115687651
+Botswana,Baseline,120.0
+Botswana,Baseline,83.33333333333334
+Botswana,Baseline,175.0
+Botswana,Holt,76.02638913137201
+Botswana,Holt,52.651754105101425
+Botswana,Holt,137.9222759010892
+Botswana,Random Forest,49.489765068406015
+Botswana,Random Forest,45.94950127617237
+Botswana,Random Forest,64.52973772294317
+Burkina Faso,Baseline,13.171577123050259
+Burkina Faso,Baseline,15.21659771233877
+Burkina Faso,Baseline,17.286015112102067
+Burkina Faso,Holt,29.03245006945245
+Burkina Faso,Holt,47.51155867956871
+Burkina Faso,Holt,66.59853647359313
+Burkina Faso,Random Forest,7.051944374393654
+Burkina Faso,Random Forest,7.555194980231421
+Burkina Faso,Random Forest,8.993077577915018
+Burundi,Baseline,0.8718516468308883
+Burundi,Baseline,2.0011195074167367
+Burundi,Baseline,15.661694700095207
+Burundi,Holt,10.397982421039547
+Burundi,Holt,21.7582730249653
+Burundi,Holt,49.54513124379124
+Burundi,Random Forest,6.502692864199651
+Burundi,Random Forest,6.122066144914133
+Burundi,Random Forest,6.285599244923976
+Cameroon,Baseline,4.336085178612762
+Cameroon,Baseline,5.822051803740512
+Cameroon,Baseline,16.557490087915877
+Cameroon,Holt,2.6297001487278227
+Cameroon,Holt,2.360676943577204
+Cameroon,Holt,10.838703473218846
+Cameroon,Random Forest,0.793546414762515
+Cameroon,Random Forest,0.9071956084505881
+Cameroon,Random Forest,8.794388154281963
+Central African Republic,Baseline,20.638339533972978
+Central African Republic,Baseline,20.544991178200352
+Central African Republic,Baseline,19.774346793349167
+Central African Republic,Holt,25.958640809227745
+Central African Republic,Holt,29.216867756733272
+Central African Republic,Holt,31.90809703908684
+Central African Republic,Random Forest,18.710281787101156
+Central African Republic,Random Forest,14.79837673934768
+Central African Republic,Random Forest,8.45329935565874
+Chad,Baseline,2.0360843417143686
+Chad,Baseline,2.0730646564221513
+Chad,Baseline,2.7358284088421976
+Chad,Holt,2.821274240581098
+Chad,Holt,4.587847168184843
+Chad,Holt,7.007475980907306
+Chad,Random Forest,6.764073682441266
+Chad,Random Forest,11.58551320915122
+Chad,Random Forest,18.18413915767068
+Comoros,Baseline,57.692307692307686
+Comoros,Baseline,78.84615384615384
+Comoros,Baseline,79.24528301886792
+Comoros,Holt,18.29676333818842
+Comoros,Holt,67.27276074192717
+Comoros,Holt,75.86134472391562
+Comoros,Random Forest,39.906318229394685
+Comoros,Random Forest,82.18919659830351
+Comoros,Random Forest,82.55627854892731
+Congo,Baseline,0.8562415502478594
+Congo,Baseline,0.08944543828264759
+Congo,Baseline,0.267379679144385
+Congo,Holt,3.284546447280614
+Congo,Holt,3.921636905597361
+Congo,Holt,4.968427662796644
+Congo,Random Forest,2.8082735258218703
+Congo,Random Forest,4.718502310782751
+Congo,Random Forest,8.048052954469526
+Cote d'Ivoire,Baseline,2.6938122332859176
+Cote d'Ivoire,Baseline,3.65218951902369
+Cote d'Ivoire,Baseline,7.241667440349085
+Cote d'Ivoire,Holt,4.6674964197011795
+Cote d'Ivoire,Holt,7.636396207546511
+Cote d'Ivoire,Holt,13.424937233775674
+Cote d'Ivoire,Random Forest,3.280566676427103
+Cote d'Ivoire,Random Forest,4.749941631484993
+Cote d'Ivoire,Random Forest,10.611021257472261
+Democratic Republic of Congo,Baseline,6.721194879089616
+Democratic Republic of Congo,Baseline,7.141837084428196
+Democratic Republic of Congo,Baseline,11.207458792837661
+Democratic Republic of Congo,Holt,5.427959912645167
+Democratic Republic of Congo,Holt,4.545172579849856
+Democratic Republic of Congo,Holt,7.164661858233368
+Democratic Republic of Congo,Random Forest,7.147801183398979
+Democratic Republic of Congo,Random Forest,9.128332458830236
+Democratic Republic of Congo,Random Forest,13.696556619136175
+Djibouti,Baseline,9.322033898305085
+Djibouti,Baseline,59.25925925925925
+Djibouti,Baseline,61.25000000000001
+Djibouti,Holt,31.339673493690107
+Djibouti,Holt,123.40941923644291
+Djibouti,Holt,158.67805555060403
+Djibouti,Random Forest,33.82803933653749
+Djibouti,Random Forest,16.65800917269145
+Djibouti,Random Forest,16.905257789270358
+Equatorial Guinea,Baseline,0.628930817610063
+Equatorial Guinea,Baseline,1.25
+Equatorial Guinea,Baseline,4.359313077939234
+Equatorial Guinea,Holt,1.2893076297186696
+Equatorial Guinea,Holt,2.562498980655434
+Equatorial Guinea,Holt,10.402904628034797
+Equatorial Guinea,Random Forest,2.6802558336388267
+Equatorial Guinea,Random Forest,3.7970635012314484
+Equatorial Guinea,Random Forest,12.759856457891322
+Eritrea,Baseline,76.30331753554502
+Eritrea,Baseline,17.72151898734177
+Eritrea,Baseline,18.954248366013072
+Eritrea,Holt,90.10685444104972
+Eritrea,Holt,41.08793138914546
+Eritrea,Holt,6.873695753547795
+Eritrea,Random Forest,43.51009465577648
+Eritrea,Random Forest,5.311961333368873
+Eritrea,Random Forest,36.02646004591683
+Eswatini,Baseline,60.0
+Eswatini,Baseline,50.0
+Eswatini,Baseline,71.42857142857143
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Holt,100.0
+Eswatini,Random Forest,45.72129735485534
+Eswatini,Random Forest,39.38385780451262
+Eswatini,Random Forest,57.23379112394552
+Ethiopia,Baseline,17.199353314264396
+Ethiopia,Baseline,10.842005676442762
+Ethiopia,Baseline,49.2432810901061
+Ethiopia,Holt,9.255452449208503
+Ethiopia,Holt,22.928458583038534
+Ethiopia,Holt,59.56431882315507
+Ethiopia,Random Forest,6.886213283650523
+Ethiopia,Random Forest,31.07676525897989
+Ethiopia,Random Forest,60.835874562478345
+Gabon,Baseline,0.23364485981308408
+Gabon,Baseline,0.6976744186046512
+Gabon,Baseline,1.3856812933025404
+Gabon,Holt,1.4018690892469103
+Gabon,Holt,2.5581394101298134
+Gabon,Holt,3.464203054304762
+Gabon,Random Forest,3.2664419507114357
+Gabon,Random Forest,5.999043563931404
+Gabon,Random Forest,6.949269931196751
+Gambia,Baseline,1.4539579967689822
+Gambia,Baseline,2.5559105431309903
+Gambia,Baseline,3.481012658227848
+Gambia,Holt,0.21001463372980175
+Gambia,Holt,0.09584362643772111
+Gambia,Holt,0.1740551233840693
+Gambia,Random Forest,0.44503971980767054
+Gambia,Random Forest,2.049015356526427
+Gambia,Random Forest,3.5405626754723043
+Ghana,Baseline,0.5451507957443067
+Ghana,Baseline,1.3260054087062723
+Ghana,Baseline,1.334612700628053
+Ghana,Holt,1.1694363694827012
+Ghana,Holt,2.076245305020907
+Ghana,Holt,3.768318216397641
+Ghana,Random Forest,0.566492542302686
+Ghana,Random Forest,1.3404284335494832
+Ghana,Random Forest,1.7833320466456712
+Guinea,Baseline,7.099508717849918
+Guinea,Baseline,8.12019838568511
+Guinea,Baseline,9.128386336866901
+Guinea,Holt,5.4209487878336144
+Guinea,Holt,4.731084247834463
+Guinea,Holt,3.9973114717768765
+Guinea,Random Forest,10.569586321720088
+Guinea,Random Forest,13.115424385779024
+Guinea,Random Forest,14.671569463758905
+Guinea-Bissau,Baseline,7.108081791626096
+Guinea-Bissau,Baseline,6.8359375
+Guinea-Bissau,Baseline,7.796610169491526
+Guinea-Bissau,Holt,3.4079839926151356
+Guinea-Bissau,Holt,14.25781179277692
+Guinea-Bissau,Holt,44.40677852112021
+Guinea-Bissau,Random Forest,18.681305555576795
+Guinea-Bissau,Random Forest,5.147517589727391
+Guinea-Bissau,Random Forest,4.893594394443541
+Kenya,Baseline,2.442368669123318
+Kenya,Baseline,3.615273897214461
+Kenya,Baseline,0.8189580066213626
+Kenya,Holt,1.8510581998778488
+Kenya,Holt,4.8683428054547875
+Kenya,Holt,12.275657398159817
+Kenya,Random Forest,3.6552136545076235
+Kenya,Random Forest,8.703815348841788
+Kenya,Random Forest,17.082055594224066
+Liberia,Baseline,18.605843157355203
+Liberia,Baseline,20.3328133125325
+Liberia,Baseline,30.697543066930244
+Liberia,Holt,22.81910569799372
+Liberia,Holt,28.421490175500992
+Liberia,Holt,43.62551595492291
+Liberia,Random Forest,22.181558075245487
+Liberia,Random Forest,26.377146044815632
+Liberia,Random Forest,40.68240128378187
+Madagascar,Baseline,18.662974683544302
+Madagascar,Baseline,12.71790373862515
+Madagascar,Baseline,35.639163640916486
+Madagascar,Holt,36.974473844844695
+Madagascar,Holt,4.748651691096881
+Madagascar,Holt,41.09600317704722
+Madagascar,Random Forest,37.69718172056803
+Madagascar,Random Forest,28.097476569745844
+Madagascar,Random Forest,63.31572219758406
+Malawi,Baseline,0.4425965665236052
+Malawi,Baseline,1.3554817275747508
+Malawi,Baseline,0.6372017353579176
+Malawi,Holt,6.679184228389688
+Malawi,Holt,12.757474557901935
+Malawi,Holt,22.234272571793735
+Malawi,Random Forest,2.324250808849221
+Malawi,Random Forest,1.377313218932124
+Malawi,Random Forest,2.572350516758408
+Mali,Baseline,13.489409141583057
+Mali,Baseline,14.085592211248862
+Mali,Baseline,14.679997183693585
+Mali,Holt,11.259038632503792
+Mali,Holt,9.601418282593453
+Mali,Holt,7.91869148683228
+Mali,Random Forest,16.16214368304312
+Mali,Random Forest,21.39750618198912
+Mali,Random Forest,27.539552882771968
+Mauritania,Baseline,137.1069182389937
+Mauritania,Baseline,5.013927576601671
+Mauritania,Baseline,36.84210526315789
+Mauritania,Holt,143.72888669889568
+Mauritania,Holt,8.690901590163831
+Mauritania,Holt,42.603173708214946
+Mauritania,Random Forest,123.0068575147939
+Mauritania,Random Forest,1.8700936883153347
+Mauritania,Random Forest,29.84330514890237
+Mozambique,Baseline,5.160133955945474
+Mozambique,Baseline,5.693562150374514
+Mozambique,Baseline,24.727272727272727
+Mozambique,Holt,24.965802424752788
+Mozambique,Holt,45.50582924000322
+Mozambique,Holt,95.19999702210194
+Mozambique,Random Forest,4.002747330070356
+Mozambique,Random Forest,3.604413641311268
+Mozambique,Random Forest,21.699874367083176
+Namibia,Baseline,150.0
+Namibia,Baseline,25.0
+Namibia,Baseline,52.17391304347826
+Namibia,Holt,74.71443844764762
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,41.64688186920729
+Namibia,Random Forest,28.343140406733813
+Namibia,Random Forest,9.23758635060834
+Niger,Baseline,4.264766022083309
+Niger,Baseline,2.5630710878685132
+Niger,Baseline,0.8846556061162771
+Niger,Holt,4.759627843583384
+Niger,Holt,5.031288148136957
+Niger,Holt,5.261487257728477
+Niger,Random Forest,3.9554992106163556
+Niger,Random Forest,0.6633858883930263
+Niger,Random Forest,4.625339877120672
+Nigeria,Baseline,4.97795671022903
+Nigeria,Baseline,6.69447818766916
+Nigeria,Baseline,8.429305481106075
+Nigeria,Holt,2.714062842367367
+Nigeria,Holt,3.774314540124932
+Nigeria,Holt,4.83233948669067
+Nigeria,Random Forest,4.05509071173109
+Nigeria,Random Forest,2.690032315251794
+Nigeria,Random Forest,0.5217931939679404
+Rwanda,Baseline,2.359791602819491
+Rwanda,Baseline,3.7752944729688918
+Rwanda,Baseline,4.8671245147805315
+Rwanda,Holt,1.4832371208627484
+Rwanda,Holt,1.9790459422266746
+Rwanda,Holt,2.169435504344548
+Rwanda,Random Forest,0.4259773480629973
+Rwanda,Random Forest,1.120608537655791
+Rwanda,Random Forest,1.4003755482214262
+Sao Tome and Principe,Baseline,100.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Random Forest,98.98335838270214
+Senegal,Baseline,17.12737127371274
+Senegal,Baseline,11.15630447414294
+Senegal,Baseline,4.7352024922118385
+Senegal,Holt,17.323314663000726
+Senegal,Holt,18.430612700125344
+Senegal,Holt,20.110064399124678
+Senegal,Random Forest,7.885693149545705
+Senegal,Random Forest,0.4250283153819898
+Senegal,Random Forest,7.475618083497472
+Sierra Leone,Baseline,10.964083175803403
+Sierra Leone,Baseline,14.620453990724922
+Sierra Leone,Baseline,41.55237377543331
+Sierra Leone,Holt,27.170741063976955
+Sierra Leone,Holt,48.26996803609854
+Sierra Leone,Holt,103.99021609797768
+Sierra Leone,Random Forest,9.927505508888174
+Sierra Leone,Random Forest,12.83377293347816
+Sierra Leone,Random Forest,41.05256597668271
+Somalia,Baseline,1.593788312219044
+Somalia,Baseline,3.331995182657567
+Somalia,Baseline,5.7534246575342465
+Somalia,Holt,2.1252643569051544
+Somalia,Holt,3.974726506935036
+Somalia,Holt,4.932119599296863
+Somalia,Random Forest,4.93646558246786
+Somalia,Random Forest,10.076599275445341
+Somalia,Random Forest,14.704823601253333
+South Africa,Baseline,32.142857142857146
+South Africa,Baseline,31.03448275862069
+South Africa,Baseline,40.625
+South Africa,Holt,26.67525669426052
+South Africa,Holt,133.63804523760837
+South Africa,Holt,0.8936288891046251
+South Africa,Random Forest,35.62479388254584
+South Africa,Random Forest,16.51441780350537
+South Africa,Random Forest,52.50973884494054
+South Sudan,Baseline,5.906797269219353
+South Sudan,Baseline,6.507462686567164
+South Sudan,Baseline,6.970469195023235
+South Sudan,Holt,3.536262680835837
+South Sudan,Holt,1.3842625600637708
+South Sudan,Holt,6.4872517236286145
+South Sudan,Random Forest,4.304280685120847
+South Sudan,Random Forest,3.0555402290887312
+South Sudan,Random Forest,4.065918082351001
+Sudan,Baseline,9.032109032109032
+Sudan,Baseline,13.498077979132345
+Sudan,Baseline,36.992000000000004
+Sudan,Holt,2.5193904313620017
+Sudan,Holt,1.1571271500059168
+Sudan,Holt,23.52467224375007
+Sudan,Random Forest,7.42686736619537
+Sudan,Random Forest,10.480937631947967
+Sudan,Random Forest,33.56290537976629
+Tanzania,Baseline,2.3335321009739616
+Tanzania,Baseline,3.6511235734734693
+Tanzania,Baseline,3.805794831636648
+Tanzania,Holt,0.08223568109823948
+Tanzania,Holt,1.5108090946421622
+Tanzania,Holt,4.28413785303787
+Tanzania,Random Forest,0.04171027004000886
+Tanzania,Random Forest,1.537994003831404
+Tanzania,Random Forest,1.54453926630532
+Togo,Baseline,0.8742244782853921
+Togo,Baseline,1.417635384179189
+Togo,Baseline,3.501157407407408
+Togo,Holt,5.1325434250510344
+Togo,Holt,9.980152648756677
+Togo,Holt,16.60879565946141
+Togo,Random Forest,5.431015192455505
+Togo,Random Forest,12.712275680861207
+Togo,Random Forest,22.352755431229046
+Uganda,Baseline,6.17043238903544
+Uganda,Baseline,5.565058729615692
+Uganda,Baseline,16.111633740984637
+Uganda,Holt,0.5522526457242785
+Uganda,Holt,5.607231807659245
+Uganda,Holt,2.321068957139908
+Uganda,Random Forest,9.34701695735829
+Uganda,Random Forest,11.464223744229393
+Uganda,Random Forest,26.87264586944943
+Zambia,Baseline,2.038012365468285
+Zambia,Baseline,3.1469323069956987
+Zambia,Baseline,0.36363636363636365
+Zambia,Holt,2.3546098356170098
+Zambia,Holt,5.538864074217076
+Zambia,Holt,13.864573391083699
+Zambia,Random Forest,1.2913964813355998
+Zambia,Random Forest,3.205943364839836
+Zambia,Random Forest,9.461359831631778
+Zimbabwe,Baseline,236.87214611872145
+Zimbabwe,Baseline,215.27777777777777
+Zimbabwe,Baseline,81.37676705593117
+Zimbabwe,Holt,165.63862217575772
+Zimbabwe,Holt,147.33722014877208
+Zimbabwe,Holt,41.55860054857875
+Zimbabwe,Random Forest,173.39916884363922
+Zimbabwe,Random Forest,163.76847572994134
+Zimbabwe,Random Forest,56.74642482755993
+Angola,Baseline,1.0204081632653061
+Angola,Baseline,26.742532005689903
+Angola,Baseline,25.071711931644796
+Angola,Holt,14.537066121965356
+Angola,Holt,62.21527052979737
+Angola,Holt,78.34717699373806
+Angola,Random Forest,4.330991141186773
+Angola,Random Forest,34.763524979548684
+Angola,Random Forest,34.36091533354629
+Benin,Baseline,1.5810637908974592
+Benin,Baseline,11.956083803384368
+Benin,Baseline,11.753468731148201
+Benin,Holt,8.846645399838213
+Benin,Holt,27.971393002480838
+Benin,Holt,35.732956514400726
+Benin,Random Forest,7.313201375212104
+Benin,Random Forest,21.02539373920704
+Benin,Random Forest,24.09952821863053
+Botswana,Baseline,16.666666666666664
+Botswana,Baseline,25.0
+Botswana,Baseline,400.0
+Botswana,Holt,22.88074345354234
+Botswana,Holt,86.37638314656242
+Botswana,Holt,653.7266044512453
+Botswana,Random Forest,5.681659814934292
+Botswana,Random Forest,76.13182557014406
+Botswana,Random Forest,638.3522537702027
+Burkina Faso,Baseline,1.807009004623996
+Burkina Faso,Baseline,3.6355753747058093
+Burkina Faso,Baseline,3.3922392486406325
+Burkina Faso,Holt,11.602578112068223
+Burkina Faso,Holt,23.66530130923389
+Burkina Faso,Holt,37.46292239420583
+Burkina Faso,Random Forest,8.330989202431084
+Burkina Faso,Random Forest,13.134865189115533
+Burkina Faso,Random Forest,15.27684379150621
+Burundi,Baseline,1.119507416736636
+Burundi,Baseline,14.6620120596636
+Burundi,Baseline,13.100641727969947
+Burundi,Holt,4.461121712566792
+Burundi,Holt,20.99468786573541
+Burundi,Holt,21.85598217275424
+Burundi,Random Forest,1.2530737899041788
+Burundi,Random Forest,11.865772823008806
+Burundi,Random Forest,11.774289533811938
+Cameroon,Baseline,1.4242115971515767
+Cameroon,Baseline,11.713497672815032
+Cameroon,Baseline,10.758844641941549
+Cameroon,Holt,0.4333301542325599
+Cameroon,Holt,7.621526239820346
+Cameroon,Holt,4.673339677809707
+Cameroon,Random Forest,1.1685198853538392
+Cameroon,Random Forest,10.200556122248884
+Cameroon,Random Forest,11.897036735937892
+Cape Verde,Baseline,100.0
+Cape Verde,Holt,100.0
+Cape Verde,Random Forest,96.80571584760274
+Central African Republic,Baseline,0.1176239952950402
+Central African Republic,Baseline,1.0886777513855899
+Central African Republic,Baseline,0.8889766890557091
+Central African Republic,Holt,10.882357473436798
+Central African Republic,Holt,7.412051118751885
+Central African Republic,Holt,4.994164170657454
+Central African Republic,Random Forest,2.202980510168382
+Central African Republic,Random Forest,0.9325310584186147
+Central African Republic,Random Forest,2.9936953080631428
+Chad,Baseline,0.03624238909828936
+Chad,Baseline,0.6857809878164441
+Chad,Baseline,0.4400519405569182
+Chad,Holt,2.714830624126678
+Chad,Holt,5.034313414353214
+Chad,Holt,5.493930504301484
+Chad,Random Forest,2.9441033512943755
+Chad,Random Forest,3.780091938120293
+Chad,Random Forest,4.873660990370916
+Comoros,Baseline,50.0
+Comoros,Baseline,50.943396226415096
+Comoros,Baseline,81.29496402877699
+Comoros,Holt,65.60941665474763
+Comoros,Holt,74.12295272691544
+Comoros,Holt,93.1319663525623
+Comoros,Random Forest,57.16622908771879
+Comoros,Random Forest,68.94156968671076
+Comoros,Random Forest,89.63063934108685
+Congo,Baseline,0.7602862254025045
+Congo,Baseline,1.1140819964349375
+Congo,Baseline,2.803328953131844
+Congo,Holt,0.5564182216351563
+Congo,Holt,0.31707246648057075
+Congo,Holt,1.279513759969955
+Congo,Random Forest,1.7974750050108301
+Congo,Random Forest,2.1602839103934257
+Congo,Random Forest,1.3868050395241278
+Cote d'Ivoire,Baseline,0.9332376166547021
+Cote d'Ivoire,Baseline,4.428558165444248
+Cote d'Ivoire,Baseline,3.9844688915595823
+Cote d'Ivoire,Holt,1.7857140859445908
+Cote d'Ivoire,Holt,1.197660043621205
+Cote d'Ivoire,Holt,4.418969666813486
+Cote d'Ivoire,Random Forest,2.0565023893026764
+Cote d'Ivoire,Random Forest,2.4935739412613547
+Cote d'Ivoire,Random Forest,3.777863340557381
+Democratic Republic of Congo,Baseline,0.39415057694504746
+Democratic Republic of Congo,Baseline,4.203723467330724
+Democratic Republic of Congo,Baseline,3.87729771263077
+Democratic Republic of Congo,Holt,1.5498223227994548
+Democratic Republic of Congo,Holt,0.16824496508062822
+Democratic Republic of Congo,Holt,2.1569579322047776
+Democratic Republic of Congo,Random Forest,7.711910854065515
+Democratic Republic of Congo,Random Forest,11.949817315683928
+Democratic Republic of Congo,Random Forest,19.27860503714358
+Djibouti,Baseline,45.67901234567901
+Djibouti,Baseline,47.5
+Djibouti,Baseline,63.888888888888886
+Djibouti,Holt,52.380966735346036
+Djibouti,Holt,61.07145733306953
+Djibouti,Holt,86.50798427400133
+Djibouti,Random Forest,30.784286656031192
+Djibouti,Random Forest,3.1718754852957254
+Djibouti,Random Forest,2.305308787321832
+Equatorial Guinea,Baseline,0.625
+Equatorial Guinea,Baseline,5.019815059445178
+Equatorial Guinea,Baseline,3.3810143042912877
+Equatorial Guinea,Holt,1.2202355671426517
+Equatorial Guinea,Holt,8.919916635246908
+Equatorial Guinea,Holt,9.139876894733012
+Equatorial Guinea,Random Forest,1.6868834101296386
+Equatorial Guinea,Random Forest,11.608397339358673
+Equatorial Guinea,Random Forest,15.881795410254574
+Eritrea,Baseline,33.22784810126582
+Eritrea,Baseline,54.03050108932462
+Eritrea,Baseline,73.15521628498728
+Eritrea,Holt,12.438060082980758
+Eritrea,Holt,17.147869045600107
+Eritrea,Holt,48.43787629781528
+Eritrea,Random Forest,56.233560421693255
+Eritrea,Random Forest,69.69008168843865
+Eritrea,Random Forest,84.30826490074342
+Eswatini,Baseline,25.0
+Eswatini,Baseline,28.57142857142857
+Eswatini,Holt,43.91169016700769
+Eswatini,Holt,76.23378162721828
+Eswatini,Random Forest,24.03213761646925
+Eswatini,Random Forest,43.8541148164393
+Ethiopia,Baseline,23.92620624408704
+Ethiopia,Baseline,56.69198039532504
+Ethiopia,Baseline,64.03846153846153
+Ethiopia,Holt,30.30564691233665
+Ethiopia,Holt,63.95547890250616
+Ethiopia,Holt,73.08551277738215
+Ethiopia,Random Forest,30.064990094019194
+Ethiopia,Random Forest,62.7705303586101
+Ethiopia,Random Forest,70.04449881612497
+Gabon,Baseline,0.46511627906976744
+Gabon,Baseline,1.1547344110854503
+Gabon,Baseline,2.5056947608200453
+Gabon,Holt,0.23255806329638462
+Gabon,Holt,0.6928405158789549
+Gabon,Holt,1.8223232791201127
+Gabon,Random Forest,0.729673130794066
+Gabon,Random Forest,4.1496342834819915
+Gabon,Random Forest,7.006723993846166
+Gambia,Baseline,1.1182108626198082
+Gambia,Baseline,2.0569620253164556
+Gambia,Baseline,3.7325038880248838
+Gambia,Holt,0.12171171211845175
+Gambia,Holt,0.39934029338162796
+Gambia,Holt,0.11108149448174454
+Gambia,Random Forest,2.0915150969239047
+Gambia,Random Forest,3.0868559095331976
+Gambia,Random Forest,4.63207074985552
+Ghana,Baseline,0.7851347814708192
+Ghana,Baseline,0.7937892533147244
+Ghana,Baseline,2.251826385904598
+Ghana,Holt,0.24426407870911057
+Ghana,Holt,0.28785777506363286
+Ghana,Holt,0.6532013578941549
+Ghana,Random Forest,0.1728648039982334
+Ghana,Random Forest,0.34198163827900924
+Ghana,Random Forest,1.056685585119936
+Guinea,Baseline,0.9530292716133424
+Guinea,Baseline,1.894385551629368
+Guinea,Baseline,1.3274768179599805
+Guinea,Holt,1.0020328933943867
+Guinea,Holt,2.052199576383275
+Guinea,Holt,4.559464551060158
+Guinea,Random Forest,2.3587502580294126
+Guinea,Random Forest,2.200748317416395
+Guinea,Random Forest,1.482334024308305
+Guinea-Bissau,Baseline,0.29296875
+Guinea-Bissau,Baseline,16.045197740112993
+Guinea-Bissau,Baseline,14.492753623188406
+Guinea-Bissau,Holt,7.421875304135028
+Guinea-Bissau,Holt,32.54237352623102
+Guinea-Bissau,Holt,38.90747026755257
+Guinea-Bissau,Random Forest,3.743065112742139
+Guinea-Bissau,Random Forest,21.54811881399218
+Guinea-Bissau,Random Forest,25.908148548517048
+Kenya,Baseline,1.2022690712048092
+Kenya,Baseline,1.6640529709008538
+Kenya,Baseline,0.1115305422100206
+Kenya,Holt,1.2413412424265544
+Kenya,Holt,1.5836415405959137
+Kenya,Holt,0.007244627640730128
+Kenya,Random Forest,1.8585391291834812
+Kenya,Random Forest,7.1684860212522254
+Kenya,Random Forest,7.644281926031415
+Liberia,Baseline,1.456058242329693
+Liberia,Baseline,10.194860208980513
+Liberia,Baseline,9.51445411170362
+Liberia,Holt,0.5396362184935989
+Liberia,Holt,0.8583517037943698
+Liberia,Holt,8.054053923675177
+Liberia,Random Forest,0.19503637579143365
+Liberia,Random Forest,8.867521788741897
+Liberia,Random Forest,11.039672904018694
+Madagascar,Baseline,38.58129591053612
+Madagascar,Baseline,20.87141605108301
+Madagascar,Baseline,39.530210974501266
+Madagascar,Holt,46.184083390216514
+Madagascar,Holt,7.4143019042293
+Madagascar,Holt,22.279918759914
+Madagascar,Random Forest,10.997822731758943
+Madagascar,Random Forest,53.80124727625636
+Madagascar,Random Forest,59.05478892832946
+Malawi,Baseline,0.9169435215946844
+Malawi,Baseline,1.0845986984815619
+Malawi,Baseline,0.5999200106652446
+Malawi,Holt,0.4784049088772866
+Malawi,Holt,1.979393354029162
+Malawi,Holt,0.7199050390534183
+Malawi,Random Forest,0.19106444628662234
+Malawi,Random Forest,4.464282922709328
+Malawi,Random Forest,6.100463757312756
+Mali,Baseline,0.5253204454717377
+Mali,Baseline,1.049074139266352
+Mali,Baseline,0.7935950558325725
+Mali,Holt,2.2556702947156575
+Mali,Holt,4.541886354188316
+Mali,Holt,7.571642599860808
+Mali,Random Forest,7.46649861157789
+Mali,Random Forest,9.943040575308874
+Mali,Random Forest,8.901824325464931
+Mauritania,Baseline,55.71030640668524
+Mauritania,Baseline,42.28675136116152
+Mauritania,Baseline,65.43478260869566
+Mauritania,Holt,61.973309866299566
+Mauritania,Holt,84.4888468010884
+Mauritania,Holt,100.0
+Mauritania,Random Forest,61.198378400333695
+Mauritania,Random Forest,52.51699561863854
+Mauritania,Random Forest,74.81242916947805
+Mozambique,Baseline,0.5072532473689201
+Mozambique,Baseline,18.606993006993005
+Mozambique,Baseline,18.13774657305249
+Mozambique,Holt,1.173195327849776
+Mozambique,Holt,20.178727935273624
+Mozambique,Holt,20.486021477787187
+Mozambique,Random Forest,0.7709663522015835
+Mozambique,Random Forest,16.591218562105304
+Mozambique,Random Forest,16.856620293635764
+Namibia,Baseline,50.0
+Namibia,Baseline,39.130434782608695
+Namibia,Baseline,56.25
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Holt,100.0
+Namibia,Random Forest,47.241012210604296
+Namibia,Random Forest,36.93320840418128
+Namibia,Random Forest,54.77452029239809
+Niger,Baseline,1.6320901097638068
+Niger,Baseline,3.2418529719340885
+Niger,Baseline,3.5063983313602796
+Niger,Holt,1.2143872668212037
+Niger,Holt,1.341238627892494
+Niger,Holt,2.84248328899648
+Niger,Random Forest,5.743922204730011
+Niger,Random Forest,12.153459247429362
+Niger,Random Forest,15.646485647783976
+Nigeria,Baseline,1.6351256313534939
+Nigeria,Baseline,3.2876890339976934
+Nigeria,Baseline,3.151411592306403
+Nigeria,Holt,1.2323852895755585
+Nigeria,Holt,2.0578447704789524
+Nigeria,Holt,1.1037171616691386
+Nigeria,Random Forest,0.5752082512473168
+Nigeria,Random Forest,2.290495167484442
+Nigeria,Random Forest,7.215441887974201
+Rwanda,Baseline,1.4497130776200544
+Rwanda,Baseline,2.5679307255897283
+Rwanda,Baseline,4.310850439882698
+Rwanda,Holt,0.12735157698650917
+Rwanda,Holt,0.6775702540343121
+Rwanda,Holt,0.5327579149910399
+Rwanda,Random Forest,3.0233759612056366
+Rwanda,Random Forest,7.1900132663129614
+Rwanda,Random Forest,12.85251485507467
+Sao Tome and Principe,Baseline,0.0
+Sao Tome and Principe,Holt,100.0
+Sao Tome and Principe,Random Forest,18.62974371646815
+Senegal,Baseline,7.205113306217316
+Senegal,Baseline,14.953271028037381
+Senegal,Baseline,5.912743972445465
+Senegal,Holt,7.280170105464097
+Senegal,Holt,7.566256194932717
+Senegal,Holt,21.273541695884234
+Senegal,Random Forest,8.214835370979376
+Senegal,Random Forest,21.25342956156078
+Senegal,Random Forest,16.302325937170153
+Sierra Leone,Baseline,3.295093971198438
+Sierra Leone,Baseline,27.565938206480784
+Sierra Leone,Baseline,27.354799879626846
+Sierra Leone,Holt,0.1785044472263941
+Sierra Leone,Holt,19.86817330502707
+Sierra Leone,Holt,15.827263664931682
+Sierra Leone,Random Forest,4.663337424987587
+Sierra Leone,Random Forest,30.854320898136645
+Sierra Leone,Random Forest,37.294928372716555
+Somalia,Baseline,1.7663588920112403
+Somalia,Baseline,4.227005870841487
+Somalia,Baseline,5.594135802469136
+Somalia,Holt,0.4392467278047132
+Somalia,Holt,0.07370924480322524
+Somalia,Holt,0.764849784715623
+Somalia,Random Forest,1.3572018427815953
+Somalia,Random Forest,0.7123990242871692
+Somalia,Random Forest,2.4262248278999214
+South Africa,Baseline,93.10344827586206
+South Africa,Baseline,12.5
+South Africa,Baseline,459.99999999999994
+South Africa,Holt,124.27244602784222
+South Africa,Holt,3.6269299474829486
+South Africa,Holt,483.1852031914759
+South Africa,Random Forest,29.1506194746646
+South Africa,Random Forest,32.01442720454411
+South Africa,Random Forest,247.82360209691845
+South Sudan,Baseline,0.5671641791044777
+South Sudan,Baseline,1.0043471743366812
+South Sudan,Baseline,0.16298710920136317
+South Sudan,Holt,6.565566414458473
+South Sudan,Holt,13.861841027690595
+South Sudan,Holt,22.470793897551673
+South Sudan,Random Forest,2.7021309677094036
+South Sudan,Random Forest,2.8833021273180606
+South Sudan,Random Forest,2.162257977478939
+Sudan,Baseline,4.909390444810543
+Sudan,Baseline,30.736
+Sudan,Baseline,31.767672787453698
+Sudan,Holt,2.6626647331953563
+Sudan,Holt,19.660960764173943
+Sudan,Holt,15.380848096784009
+Sudan,Random Forest,1.8305613278918935
+Sudan,Random Forest,28.679662292108375
+Sudan,Random Forest,30.725950772688197
+Tanzania,Baseline,1.3490725126475547
+Tanzania,Baseline,1.5074393108848865
+Tanzania,Baseline,3.4801626889724506
+Tanzania,Holt,1.599892378332079
+Tanzania,Holt,4.301752376350088
+Tanzania,Holt,5.020253841948907
+Tanzania,Random Forest,1.3469897725718756
+Tanzania,Random Forest,2.958321811543475
+Tanzania,Random Forest,0.8899283520918366
+Togo,Baseline,0.5387014459880919
+Togo,Baseline,2.604166666666667
+Togo,Baseline,1.7211703958691909
+Togo,Holt,0.34023214196023166
+Togo,Holt,0.8101858215889314
+Togo,Holt,0.9466428102362374
+Togo,Random Forest,3.902660856148308
+Togo,Random Forest,5.7761823365429645
+Togo,Random Forest,6.9249031669875505
+Uganda,Baseline,0.5701904436081652
+Uganda,Baseline,9.363436814048292
+Uganda,Baseline,7.6154036040483835
+Uganda,Holt,6.178766663854763
+Uganda,Holt,2.9743756437133135
+Uganda,Holt,10.595509104377483
+Uganda,Random Forest,1.3057363236621475
+Uganda,Random Forest,8.253913399214987
+Uganda,Random Forest,6.780343457934911
+Zambia,Baseline,1.1319900384876613
+Zambia,Baseline,2.4516129032258065
+Zambia,Baseline,0.598940336328035
+Zambia,Holt,1.3979849627973102
+Zambia,Holt,7.694967510555734
+Zambia,Holt,8.321745783647087
+Zambia,Random Forest,1.708597824445344
+Zambia,Random Forest,7.650134637878131
+Zambia,Random Forest,9.46691057657667
+Zimbabwe,Baseline,6.41025641025641
+Zimbabwe,Baseline,46.15857406269207
+Zimbabwe,Baseline,129.92125984251967
+Zimbabwe,Holt,119.1492098586808
+Zimbabwe,Holt,24.28463247117571
+Zimbabwe,Holt,423.09326412987
+Zimbabwe,Random Forest,4.085062290681614
+Zimbabwe,Random Forest,35.5987265105285
+Zimbabwe,Random Forest,184.54816603390475
