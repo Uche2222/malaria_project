@@ -17,6 +17,7 @@
 - Holt wins on MAE in 17 of 49 countries.
 - Alert rule (mean + 2 standard deviations of earlier years): 61 flags across 19 countries, about 6% of testable years.
 - Flags are statistical signals, not confirmed outbreaks. Rising trends can trigger flags because the historical mean lags behind.
+- Random Forest (trained on all countries, data up to 2019): median MAPE 12.6% on 2020-2024. It beats the baseline in 21 of 46 countries.
 
 ## Open questions
 - Should the alert rule (Step 11) flag years above the historical mean plus 2 standard deviations?
