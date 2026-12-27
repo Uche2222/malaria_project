@@ -45,3 +45,21 @@ for name, col in [("Baseline", "naive_MAPE"), ("Holt", "holt_MAPE"), ("Random Fo
     print(f"Median MAPE, {name}: {both[col].median():.1f}%")
 wins = (both["ml_MAPE"] < both["naive_MAPE"]).sum()
 print(f"Random Forest beat the baseline in {wins} of {len(both)} countries")
+# Retrain on all years, then forecast 3 years ahead
+X, y = [], []
+for g in groups.values():
+    lg = np.log1p(g["deaths"].values)
+    for t in range(3, len(g)):
+        X.append(features(lg[:t]))
+        y.append(lg[t] - lg[t - 1])
+model.fit(X, y)
+
+future = []
+for country, g in groups.items():
+    history = list(np.log1p(g["deaths"].values))
+    last_year = int(g["year"].iloc[-1])
+    for i in range(1, 4):
+        history.append(history[-1] + model.predict([features(history)])[0])
+        future.append({"country": country, "year": last_year + i,
+                       "forecast": np.expm1(history[-1])})
+pd.DataFrame(future).to_csv("data/processed/ml_forecasts.csv", index=False)

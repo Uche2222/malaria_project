@@ -44,6 +44,13 @@ if not holt.empty:
         x=holt_line["year"], y=holt_line["forecast"],
         mode="lines+markers", name="Holt forecast",
         line=dict(dash="dash")))
+    ml_fc = pd.read_csv("data/processed/ml_forecasts.csv")
+ml_fc = ml_fc[ml_fc["country"] == country]
+if not ml_fc.empty:
+    fig.add_trace(go.Scatter(
+        x=[last_year] + list(ml_fc["year"]),
+        y=[last_value] + list(ml_fc["forecast"]),
+        mode="lines+markers", name="Random Forest forecast"))
 fig.update_layout(title=f"Malaria deaths: {country}",
                   xaxis_title="Year", yaxis_title="Deaths")
 st.plotly_chart(fig)
@@ -56,3 +63,10 @@ if not acc.empty:
     col1.metric("Baseline error (MAPE)", f"{acc['naive_MAPE'].iloc[0]:.1f}%")
     col2.metric("Holt error (MAPE)", f"{acc['holt_MAPE'].iloc[0]:.1f}%")
     st.caption("Lower is better. Forecasts are estimates, not confirmed figures.")
+    st.subheader("Random Forest accuracy (2020-2024)")
+ml_acc = pd.read_csv("data/processed/ml_metrics.csv")
+ml_acc = ml_acc[ml_acc["country"] == country]
+if ml_acc.empty:
+    st.write("Not available for this country.")
+else:
+    st.metric("Random Forest error (MAPE)", f"{ml_acc['ml_MAPE'].iloc[0]:.1f}%")
