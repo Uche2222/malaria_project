@@ -1,72 +1,51 @@
+import numpy as np
 import pandas as pd
 import streamlit as st
-import plotly.graph_objects as go
+import plotly.express as px
 
-st.title("Malaria Trend Dashboard: Africa")
+st.set_page_config(page_title="Disease Surveillance: Africa", layout="wide")
 
-@st.cache_data
-def load_data():
-    df = pd.read_csv("data/processed/malaria.csv")
-    fc = pd.read_csv("data/processed/forecasts.csv")
-    metrics = pd.read_csv("data/processed/forecast_metrics.csv")
-    return df, fc, metrics
+df = pd.read_csv("data/processed/malaria.csv")
+alerts = pd.read_csv("data/processed/alerts.csv")
 
-df, fc, metrics = load_data()
+latest = int(df["year"].max())
+now = df[df["year"] == latest].copy()
+before = df[df["year"] == latest - 1]
+now_alerts = alerts[alerts["year"] == latest]
 
-country = st.sidebar.selectbox("Country", sorted(df["country"].unique()))
-subset = df[df["country"] == country].sort_values("year")
-holt = fc[fc["country"] == country].sort_values("year")
-acc = metrics[metrics["country"] == country]
+st.title("Disease Surveillance System: Africa")
+st.write("Where is the burden highest, how is it changing, and what needs attention?")
 
-# Baseline forecast: repeat the last actual value for the next 3 years
-last_year = int(subset["year"].iloc[-1])
-last_value = float(subset["deaths"].iloc[-1])
-baseline = pd.DataFrame({
-    "year": range(last_year + 1, last_year + 4),
-    "forecast": [last_value] * 3,
-})
+total = now["deaths"].sum()
+change = total - before["deaths"].sum()
+top = now.loc[now["deaths"].idxmax()]
 
-fig = go.Figure()
-fig.add_trace(go.Scatter(
-    x=subset["year"], y=subset["deaths"],
-    mode="lines+markers", name="Actual deaths"))
-fig.add_trace(go.Scatter(
-    x=baseline["year"], y=baseline["forecast"],
-    mode="lines+markers", name="Baseline forecast",
-    line=dict(dash="dot")))
-if not holt.empty:
-    # start the Holt line from the last actual point so the lines connect
-    holt_line = pd.concat([
-        pd.DataFrame({"year": [last_year], "forecast": [last_value]}),
-        holt[["year", "forecast"]],
-    ])
-    fig.add_trace(go.Scatter(
-        x=holt_line["year"], y=holt_line["forecast"],
-        mode="lines+markers", name="Holt forecast",
-        line=dict(dash="dash")))
-    ml_fc = pd.read_csv("data/processed/ml_forecasts.csv")
-ml_fc = ml_fc[ml_fc["country"] == country]
-if not ml_fc.empty:
-    fig.add_trace(go.Scatter(
-        x=[last_year] + list(ml_fc["year"]),
-        y=[last_value] + list(ml_fc["forecast"]),
-        mode="lines+markers", name="Random Forest forecast"))
-fig.update_layout(title=f"Malaria deaths: {country}",
-                  xaxis_title="Year", yaxis_title="Deaths")
+c1, c2, c3 = st.columns(3)
+c1.metric(f"Estimated malaria deaths, {latest}", f"{total:,.0f}",
+          f"{change:+,.0f} vs {latest - 1}", delta_color="inverse")
+c2.metric("Highest burden", top["country"])
+c3.metric(f"Countries with an alert, {latest}", len(now_alerts))
+
+# Log scale, so that one large country does not hide all the others
+now["shade"] = np.log10(now["deaths"] + 1)
+fig = px.choropleth(
+    now, locations="iso_code", color="shade", scope="africa",
+    hover_name="country",
+    hover_data={"deaths": ":,.0f", "shade": False, "iso_code": False},
+    color_continuous_scale="Reds",
+    title=f"Estimated malaria deaths by country, {latest}")
+fig.update_layout(height=600, margin=dict(l=0, r=0, t=40, b=0))
+fig.update_coloraxes(colorbar=dict(
+    title="Deaths", tickvals=[0, 1, 2, 3, 4, 5],
+    ticktext=["0", "10", "100", "1k", "10k", "100k"]))
 st.plotly_chart(fig)
 
-st.metric(f"Deaths in {last_year}", f"{last_value:,.0f}")
-
-if not acc.empty:
-    st.subheader("Forecast accuracy on the last 5 years")
-    col1, col2 = st.columns(2)
-    col1.metric("Baseline error (MAPE)", f"{acc['naive_MAPE'].iloc[0]:.1f}%")
-    col2.metric("Holt error (MAPE)", f"{acc['holt_MAPE'].iloc[0]:.1f}%")
-    st.caption("Lower is better. Forecasts are estimates, not confirmed figures.")
-    st.subheader("Random Forest accuracy (2020-2024)")
-ml_acc = pd.read_csv("data/processed/ml_metrics.csv")
-ml_acc = ml_acc[ml_acc["country"] == country]
-if ml_acc.empty:
-    st.write("Not available for this country.")
+st.subheader(f"Malaria alerts in {latest}")
+if now_alerts.empty:
+    st.write("No alerts.")
 else:
-    st.metric("Random Forest error (MAPE)", f"{ml_acc['ml_MAPE'].iloc[0]:.1f}%")
+    st.dataframe(now_alerts[["country", "deaths", "threshold"]], hide_index=True)
+
+st.caption("Estimates from WHO data via Our World in Data. Yearly figures. "
+           "Alerts are signals to investigate, not confirmed outbreaks. "
+           "Blank areas on the map have no data.")
