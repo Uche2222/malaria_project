@@ -20,6 +20,9 @@
 - Random Forest (trained on all countries, data up to 2019): median MAPE 12.6% on 2020-2024. It beats the baseline in 21 of 46 countries.
 - Backtest (7 starting points, 2015-2021, 3 years ahead), median error: baseline 9.1%, Random Forest 11.1%, Holt 14.1%.
 - Conclusion: with only yearly death estimates as input, the ML model does not beat the simple baseline.
+- Cholera: reported cases, 2000-2024, 630 rows, 50 countries. Only 4 countries have all 25 years.
+- Cholera has trends and alerts only, because gaps make country forecasts unreliable.
+- Cholera alerts: above mean + 2 standard deviations of at least 5 earlier reported years, and at least 100 cases.
 
 ## Open questions
 - Should the alert rule (Step 11) flag years above the historical mean plus 2 standard deviations?
