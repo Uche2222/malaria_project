@@ -11,14 +11,14 @@ AFRICA_ISO = [
 ]
 
 # Read the raw file (we never edit this file)
-df = pd.read_csv("data/raw/malaria_raw.csv")
+df = pd.read_csv("data/raw/malaria_who.csv")
 
 # Shorter, consistent column names
 df = df.rename(columns={
     "Entity": "country",
     "Code": "iso_code",
     "Year": "year",
-    "Total deaths from malaria among both sexes": "deaths",
+        "Estimated number of malaria deaths": "deaths",
 })
 
 # Keep only real countries: drop rows with no code,

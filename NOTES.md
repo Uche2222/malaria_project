@@ -1,8 +1,8 @@
 # Project notes
 
 ## Data
-- Source: Our World in Data, "Total deaths from malaria among both sexes" (Global Burden of Disease estimates).
-- Coverage: 54 African countries, yearly, about 22 years each.
+- Source: Our World in Data, WHO Global Health Observatory, "Estimated number of malaria deaths".
+- Coverage: African countries in the series, yearly, 2000 to 2024.
 - Limitation: these are modelled estimates, not counts reported by health facilities. The data is yearly, so it cannot show weekly outbreaks.
 
 ## Decisions
@@ -12,10 +12,10 @@
 - Used MAPE as well as MAE, because absolute errors are not comparable across countries of different sizes.
 
 ## Results so far
-- Median MAPE: baseline 9.2%, Holt 15.9%. The baseline is more accurate for most countries.
-- Holt wins in 19 of 54 countries, including Gabon (6.8% vs 8.0%) but not Nigeria (13.6% vs 7.0%).
-- Holt overreacts in high-burden countries (Nigeria, Mali, DRC).
-- Alert rule (mean + 2 standard deviations of earlier years): 52 flags across 17 countries, about 6% of testable years.
+- Data: 1,226 rows, 50 countries; 49 had enough history to forecast.
+- Median MAPE: baseline 7.8%, Holt 13.3%. The baseline is more accurate for the typical country.
+- Holt wins on MAE in 17 of 49 countries.
+- Alert rule (mean + 2 standard deviations of earlier years): 61 flags across 19 countries, about 6% of testable years.
 - Flags are statistical signals, not confirmed outbreaks. Rising trends can trigger flags because the historical mean lags behind.
 
 ## Open questions
